@@ -153,6 +153,8 @@ DOCS = {
               'Thông tư 88/2021/TT-BTC — Hướng dẫn chế độ kế toán cho các hộ kinh doanh, cá nhân kinh doanh'),
  'luat-33' : ('Luật-33-2026-QH16.docx', 'Luật 33/2026', 'Sửa đổi Luật Thuế TNDN, Thuế SDĐPNN & Thuế TNCN',
               'Luật 33/2026/QH16 — Sửa đổi, bổ sung một số điều của Luật Thuế TNDN, Luật Thuế sử dụng đất phi nông nghiệp, Luật Thuế TNCN'),
+ 'luat-28' : ('Luật-28-2026-QH16.docx', 'Luật 28/2026', 'Luật Phát triển doanh nghiệp nhỏ và vừa (thay Luật 04/2017)',
+              'Luật 28/2026/QH16 — Luật Phát triển doanh nghiệp nhỏ và vừa'),
 }
 
 # Ngày hiệu lực chuẩn (override khi parser không bắt được)
@@ -181,6 +183,7 @@ EFF = {
  'tt89':'01/07/2026',
  'tt88':'01/01/2022',
  'luat-33':'01/01/2027',
+ 'luat-28':'01/07/2027',
 }
 
 # Cache .docx convert từ .doc (textutil, macOS)
@@ -208,7 +211,8 @@ def ensure_docx(path):
 
 # ----------------- docx parsing -----------------
 def runtext(frag):
-    frag = frag.replace('<w:tab/>', ' ').replace('<w:br/>', '\n').replace('<w:br ', '\n<w:br ')
+    frag = frag.replace('<w:tab/>', '<w:t> </w:t>').replace('<w:br/>', '<w:t>\n</w:t>')
+    frag = re.sub(r'<w:br\s[^>]*/>', '<w:t>\n</w:t>', frag)
     # <w:t> hoặc <w:t ...> — KHÔNG khớp <w:tab>/<w:tabs> (phải có ' ' hoặc '>' ngay sau 't')
     txt = ''.join(re.findall(r'<w:t(?:\s[^>]*)?>(.*?)</w:t>', frag, re.DOTALL))
     return htmllib.unescape(txt)
@@ -266,6 +270,7 @@ def parse_docx(path, slug):
     chuong = ''
     muc = ''
     pending_chuong = None  # ('Chương I', maybe title)
+    pending_muc = None     # ('Mục 1', maybe title)
     effective = ''
     sign_date = ''  # ngày ký ban hành (fallback khi 'hiệu lực kể từ ngày ký')
     fallback = []  # nội dung khi VB không có cấu trúc "Điều N." (vd Công văn)
@@ -311,12 +316,22 @@ def parse_docx(path, slug):
         if pending_chuong is not None:
             label, lab_title = pending_chuong
             if head and not DIEU_RE.match(t) and not CHUONG_RE.match(t) and not MUC_RE.match(t):
-                chuong = f"{label} — {t}"
+                chuong = f"{label} — {re.sub(r'\s+', ' ', t).strip()}"
                 pending_chuong = None
                 continue
             else:
                 chuong = (f"{label} — {lab_title}" if lab_title else label)
                 pending_chuong = None
+        # resolve pending mục title
+        if pending_muc is not None:
+            mlab, mtitle = pending_muc
+            if head and not DIEU_RE.match(t) and not CHUONG_RE.match(t) and not MUC_RE.match(t):
+                muc = f"{mlab} — {re.sub(r'\s+', ' ', t).strip()}"
+                pending_muc = None
+                continue
+            else:
+                muc = (f"{mlab} — {mtitle}" if mtitle else mlab)
+                pending_muc = None
         mch = CHUONG_RE.match(t) if head else None
         mdi = DIEU_RE.match(t) if head else None
         mmu = MUC_RE.match(t) if head else None
@@ -336,7 +351,11 @@ def parse_docx(path, slug):
             pending_chuong = (f"Chương {mch.group(1)}", re.sub(r'\s+', ' ', mch.group(2)).strip())
             muc = ''
         elif mmu:
-            muc = re.sub(r'\s+', ' ', t).strip()
+            mrest = re.sub(r'\s+', ' ', mmu.group(2)).strip()
+            if mrest:
+                muc = f"Mục {mmu.group(1)} — {mrest}"
+            else:
+                pending_muc = (f"Mục {mmu.group(1)}", '')
         else:
             push_p(t)
     if not outline and fallback:

@@ -2850,5 +2850,132 @@
         "links": []
       }
     ]
+  },
+  "luat-28": {
+    "luat-28_4": [
+      {
+        "match": "không quá 300 người",
+        "title": "Nâng trần tiêu chí xác định DNNVV (áp dụng chính sách thuế sớm từ 01/01/2027)",
+        "summary": "So với Luật 04/2017/QH14 (≤200 lao động, ≤100 tỷ vốn hoặc ≤300 tỷ doanh thu), Luật 28/2026 nâng mạnh ngưỡng DNNVV lên <b>≤300 lao động bình quân</b> và <b>≤150 tỷ đồng tổng nguồn vốn</b> hoặc <b>≤400 tỷ đồng tổng doanh thu</b>. Đặc biệt theo khoản 2 Điều 31, tiêu chí này có hiệu lực sớm từ <b>01/01/2027</b> để áp dụng ngay các chính sách thuế (như miễn thuế TNDN 3 năm tại Luật 33/2026).",
+        "links": [
+          {
+            "targetSlug": "luat-33",
+            "targetAnchor": "luat-33_1",
+            "label": "Xem Luật 33/2026 — Miễn thuế TNDN 3 năm cho DNNVV mới"
+          }
+        ]
+      }
+    ],
+    "luat-28_9": [
+      {
+        "match": "tổng doanh thu năm không quá 10 tỷ đồng",
+        "title": "Đồng bộ ngưỡng 10 tỷ đồng lựa chọn phương pháp tính thuế TNDN",
+        "summary": "Đồng bộ hoàn toàn với <b>khoản 3 Điều 1 Luật 33/2026/QH16</b>: doanh nghiệp có tổng doanh thu năm không quá <b>10 tỷ đồng</b> được quyền lựa chọn tính thuế theo phương pháp kê khai hoặc tỷ lệ % trên doanh thu (áp dụng từ kỳ tính thuế năm 2027).",
+        "links": [
+          {
+            "targetSlug": "luat-33",
+            "targetAnchor": "luat-33_1",
+            "label": "Xem chi tiết sửa đổi Điều 11 Luật Thuế TNDN tại Luật 33/2026"
+          }
+        ]
+      }
+    ],
+    "luat-28_10": [
+      {
+        "match": "hỗ trợ giảm tối thiểu 30% tiền thuê lại đất trong thời hạn 05 năm",
+        "title": "Hỗ trợ giảm tối thiểu 30% tiền thuê lại đất KCN/CCN trong 5 năm",
+        "summary": "Khoản hỗ trợ giảm tối thiểu <b>30% tiền thuê lại đất trong 05 năm</b> được <b>khấu trừ trực tiếp</b> vào số tiền DNNVV phải thanh toán theo hợp đồng với chủ đầu tư hạ tầng (qua cơ chế Nhà nước hoàn trả cho chủ đầu tư hoặc cấp voucher cho DNNVV). Ngoài ra, KCN/CCN/cơ sở ươm tạo thành lập mới phải dành bình quân 20 ha hoặc 5% diện tích cho DNNVV.",
+        "links": []
+      }
+    ],
+    "luat-28_11": [
+      {
+        "match": "cung cấp miễn phí các nền tảng số, phần mềm kế toán dùng chung cho doanh nghiệp siêu nhỏ, doanh nghiệp nhỏ",
+        "title": "Miễn phí nền tảng số & phần mềm kế toán dùng chung",
+        "summary": "Nhà nước bố trí kinh phí cung cấp <b>miễn phí</b> nền tảng số và phần mềm kế toán dùng chung cho doanh nghiệp siêu nhỏ và doanh nghiệp nhỏ (đặc biệt cả DN chuyển đổi từ HKD và DN nhóm yếu thế/vùng khó khăn theo Điều 17, Điều 20).",
+        "links": [
+          {
+            "targetSlug": "tt58",
+            "targetAnchor": "tt58_1",
+            "label": "Xem TT 58/2026 — Chế độ kế toán DN siêu nhỏ"
+          }
+        ]
+      }
+    ],
+    "luat-28_12": [
+      {
+        "match": "giá gói thầu không quá 20 tỷ đồng được dành cho doanh nghiệp nhỏ và vừa tham gia",
+        "title": "Ưu tiên gói thầu ngân sách ≤ 20 tỷ đồng & tối thiểu 20% giá trị mua sắm công",
+        "summary": "Hai cơ chế ưu tiên song song: (1) Gói thầu xây lắp, hàng hóa, hỗn hợp sử dụng NSNN giá <b>≤ 20 tỷ đồng</b> dành cho DNNVV; và (2) mỗi cơ quan, tổ chức phải dành <b>tối thiểu 20%</b> tổng giá trị các gói thầu mua sắm NSNN hằng năm cho DNNVV (công khai trên Hệ thống mạng đấu thầu quốc gia).",
+        "links": []
+      }
+    ],
+    "luat-28_19": [
+      {
+        "match": "không thuộc đối tượng nộp thuế thu nhập doanh nghiệp",
+        "title": "Ưu đãi thuế cho Quỹ đầu tư mạo hiểm tư nhân & nhà đầu tư khởi nghiệp sáng tạo",
+        "summary": "Quỹ đầu tư mạo hiểm tư nhân đầu tư vào DNNVV khởi nghiệp sáng tạo <b>không phải nộp thuế TNDN</b> (thu nhập phân bổ trực tiếp cho nhà quản lý quỹ và nhà đầu tư), đồng thời nhà đầu tư cá nhân góp vốn được <b>miễn thuế TNCN</b>. Ngoài ra, người quản lý quỹ có vốn nhà nước được miễn trách nhiệm dân sự & loại trừ trách nhiệm hành chính nếu tổn thất do rủi ro khách quan đã tuân thủ đúng quy trình.",
+        "links": []
+      }
+    ],
+    "luat-28_20": [
+      {
+        "match": "thời hạn 36 tháng kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu",
+        "title": "Gói hỗ trợ 36 tháng cho Hộ kinh doanh chuyển đổi lên doanh nghiệp",
+        "summary": "Trong suốt <b>36 tháng (03 năm)</b> kể từ ngày cấp GCNĐKDN lần đầu, DN chuyển đổi từ HKD/CNKD được hưởng đồng thời: (1) áp dụng cơ chế thuế, kế toán, biểu mẫu tối giản của DN siêu nhỏ; (2) hướng dẫn miễn phí & cảnh báo tuân thủ pháp luật; (3) hỗ trợ chi phí dịch vụ kế toán; (4) miễn phí phần mềm kế toán dùng chung. Bên cạnh đó còn được miễn thuế TNDN 03 năm theo Luật 33/2026 và giảm đóng BHTN/BHTNLĐ-BNN 12 tháng.",
+        "links": [
+          {
+            "targetSlug": "tt58",
+            "targetAnchor": "tt58_1",
+            "label": "Xem TT 58/2026 — Kế toán DN siêu nhỏ"
+          },
+          {
+            "targetSlug": "luat-33",
+            "targetAnchor": "luat-33_1",
+            "label": "Xem Luật 33/2026 — Miễn thuế TNDN 3 năm cho DNNVV mới"
+          }
+        ]
+      },
+      {
+        "match": "Không bắt buộc phải có kế toán trưởng",
+        "title": "Tối giản bộ máy quản trị cho Công ty TNHH 1TV siêu nhỏ chuyển đổi từ HKD",
+        "summary": "Chủ hộ kinh doanh khi chuyển đổi sang mô hình <b>Công ty TNHH 1TV do cá nhân làm chủ sở hữu</b> quy mô siêu nhỏ không bắt buộc có Chủ tịch công ty và <b>không bắt buộc có kế toán trưởng</b> — chủ sở hữu có thể trực tiếp làm kế toán hoặc bố trí người thân, người đang làm quản lý, thủ kho, thủ quỹ hoặc thuê dịch vụ kế toán.",
+        "links": [
+          {
+            "targetSlug": "luat-59",
+            "targetAnchor": "luat-59_1",
+            "label": "Đối chiếu Luật Doanh nghiệp 59/2020"
+          }
+        ]
+      }
+    ],
+    "luat-28_22": [
+      {
+        "match": "tính vào chi phí được trừ khi xác định thu nhập chịu thuế thu nhập doanh nghiệp của doanh nghiệp đầu chuỗi, doanh nghiệp lớn",
+        "title": "Chi phí hỗ trợ DNNVV chuỗi giá trị được trừ khi tính thuế TNDN",
+        "summary": "Đồng bộ trực tiếp với <b>khoản 2 Điều 1 Luật 33/2026/QH16</b> (sửa điểm b3 khoản 1 Điều 9 Luật Thuế TNDN 67/2025): DN đầu chuỗi, DN lớn được tính toàn bộ chi phí đào tạo, đào tạo lại nhân lực, tư vấn hoàn thiện sản phẩm, dịch vụ và chuyển giao công nghệ cho DNNVV tham gia chuỗi giá trị vào chi phí được trừ thuế TNDN.",
+        "links": [
+          {
+            "targetSlug": "luat-33",
+            "targetAnchor": "luat-33_1",
+            "label": "Xem quy định tương ứng tại Luật 33/2026"
+          }
+        ]
+      }
+    ],
+    "luat-28_31": [
+      {
+        "match": "hiệu lực thi hành từ ngày 01 tháng 01 năm 2027 và được thực hiện từ kỳ tính thuế năm 2027",
+        "title": "Lưu ý 2 mốc hiệu lực: 01/01/2027 (chính sách thuế) & 01/07/2027 (toàn Luật)",
+        "summary": "Dù Luật 28/2026/QH16 có hiệu lực chung từ <b>01/07/2027</b> (thay thế Luật 04/2017/QH14), nhưng <b>tiêu chí xác định DNNVV mới tại Điều 4</b> (≤300 LĐ, ≤150 tỷ vốn/400 tỷ doanh thu) được áp dụng sớm hơn 6 tháng — ngay từ <b>01/01/2027</b> để khớp đồng bộ với kỳ tính thuế năm 2027 của Luật 33/2026/QH16.",
+        "links": [
+          {
+            "targetSlug": "luat-33",
+            "targetAnchor": "luat-33_4",
+            "label": "Xem Điều 4 Luật 33/2026 về hiệu lực kỳ tính thuế 2027"
+          }
+        ]
+      }
+    ]
   }
 }

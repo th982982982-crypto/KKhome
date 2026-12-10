@@ -357,6 +357,14 @@
         "label": "Thay thế Thông tư 132/2018/TT-BTC",
         "note": "(chưa nạp)"
       }
+    ],
+    "tt58_1": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-28",
+        "targetAnchor": "luat-28_20",
+        "label": "Luật 28/2026 — Điều 20: HKD chuyển đổi lên DN áp dụng chế độ kế toán DN siêu nhỏ trong 36 tháng"
+      }
     ]
   },
   "tt152": {
@@ -372,6 +380,12 @@
         "targetSlug": "tt58",
         "targetAnchor": "tt58_2",
         "label": "TT 58/2026 — DN siêu nhỏ (khi HKD thành lập DN)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-28",
+        "targetAnchor": "luat-28_20",
+        "label": "Luật 28/2026 — Điều 20: Chính sách ưu đãi đặc thù cho HKD chuyển đổi lên doanh nghiệp (từ 01/07/2027)"
       }
     ],
     "tt152_4": [
@@ -1097,6 +1111,12 @@
         "targetSlug": "nd132",
         "targetAnchor": "nd132_1",
         "label": "NĐ 132/2020 — Quản lý thuế DN có giao dịch liên kết"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-28",
+        "targetAnchor": "luat-28_20",
+        "label": "Luật 28/2026 — Điều 20.9: Công ty TNHH 1TV siêu nhỏ chuyển đổi từ HKD không bắt buộc có Chủ tịch công ty & Kế toán trưởng"
       }
     ]
   },
@@ -2684,6 +2704,12 @@
         "targetSlug": "luat-09",
         "targetAnchor": "luat-09_3",
         "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-28",
+        "targetAnchor": "luat-28_4",
+        "label": "Luật 28/2026 — Điều 4, 9, 22: Tiêu chí DNNVV (≤300 LĐ, ≤150 tỷ vốn/400 tỷ DT — áp dụng thuế từ 01/01/2027) & chuỗi giá trị"
       }
     ],
     "luat-33_2": [
@@ -2736,6 +2762,161 @@
         "kind": "note",
         "label": "Bãi bỏ khoản 4 và khoản 5 Điều 10 Nghị quyết 198/2025/QH15 ngày 17/05/2025 về phát triển kinh tế tư nhân",
         "note": "(từ 01/01/2027)"
+      }
+    ]
+  },
+  "luat-28": {
+    "luat-28_4": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1: Miễn thuế TNDN 3 năm cho DNNVV & ngưỡng 10 tỷ đồng (áp dụng từ 01/01/2027)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "rates",
+        "label": "Luật Thuế TNDN 67/2025 — Thuế suất 15% (≤3 tỷ) và 17% (3–50 tỷ)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt58",
+        "targetAnchor": "tt58_2",
+        "label": "TT 58/2026 — Điều 2: Đối tượng doanh nghiệp siêu nhỏ"
+      }
+    ],
+    "luat-28_9": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1: Miễn thuế TNDN 3 năm DNNVV & lựa chọn PP tính thuế cho DN ≤ 10 tỷ"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "method",
+        "label": "Luật Thuế TNDN 67/2025 — Điều 10, 11: Thuế suất ưu đãi & Phương pháp tính thuế"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt58",
+        "targetAnchor": "tt58_1",
+        "label": "TT 58/2026 — Chế độ kế toán đơn giản cho doanh nghiệp siêu nhỏ"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt133",
+        "targetAnchor": "tt133_1",
+        "label": "TT 133/2016 — Chế độ kế toán doanh nghiệp nhỏ và vừa"
+      }
+    ],
+    "luat-28_11": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "fund",
+        "label": "Luật Thuế TNDN 67/2025 — Quỹ phát triển khoa học và công nghệ"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_9",
+        "label": "NĐ 320/2025 — Điều 9: Khấu trừ bổ sung chi phí R&D (tối đa 200%)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_22",
+        "label": "NĐ 320/2025 — Điều 22: Trích lập Quỹ phát triển KH&CN"
+      }
+    ],
+    "luat-28_17": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1.4: Giảm thuế TNDN cho DN sử dụng nhiều lao động người khuyết tật, người DTTS"
+      }
+    ],
+    "luat-28_19": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "incentive-exempt",
+        "label": "Luật Thuế TNDN 67/2025 — Ưu đãi miễn, giảm thuế TNDN"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-109",
+        "targetAnchor": "luat-109_5",
+        "label": "Luật Thuế TNCN 109/2025 — Điều 5: Các trường hợp miễn, giảm thuế TNCN khác"
+      }
+    ],
+    "luat-28_20": [
+      {
+        "kind": "guidance",
+        "targetSlug": "tt58",
+        "targetAnchor": "tt58_1",
+        "label": "TT 58/2026 — Chế độ kế toán DN siêu nhỏ (áp dụng 36 tháng cho DN chuyển đổi từ HKD)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt152",
+        "targetAnchor": "tt152_1",
+        "label": "TT 152/2025 — Kế toán hộ kinh doanh, cá nhân kinh doanh trước khi chuyển đổi"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-59",
+        "targetAnchor": "luat-59_1",
+        "label": "Luật Doanh nghiệp 59/2020 — Mô hình Công ty TNHH 1TV & đăng ký doanh nghiệp"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-41",
+        "targetAnchor": "luat-41_1",
+        "label": "Luật Bảo hiểm xã hội 41/2024 — Nghĩa vụ đóng BHXH cho người lao động"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-74",
+        "targetAnchor": "luat-74_1",
+        "label": "Luật Việc làm 74/2025 — Quỹ BHTN & giảm mức đóng 12 tháng cho DN chuyển đổi từ HKD"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Miễn thuế TNDN 3 năm & ngưỡng 10 tỷ đồng lựa chọn PP tính thuế"
+      }
+    ],
+    "luat-28_22": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1.2: Chi phí đào tạo, tư vấn, chuyển giao công nghệ cho DNNVV chuỗi giá trị được trừ TNDN"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "expenses",
+        "label": "Luật Thuế TNDN 67/2025 — Điều 9: Các khoản chi được trừ"
+      }
+    ],
+    "luat-28_31": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_4",
+        "label": "Luật 33/2026 — Điều 4: Đồng bộ hiệu lực 01/01/2027 đối với chính sách thuế DNNVV"
+      },
+      {
+        "kind": "note",
+        "label": "Thay thế Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 (đã sửa đổi bởi Luật 64/2020/QH14)",
+        "note": "từ 01/07/2027 (riêng Điều 4 áp dụng thuế từ 01/01/2027)"
       }
     ]
   }

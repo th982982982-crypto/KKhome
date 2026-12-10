@@ -161,6 +161,7 @@ export const DOC_TAXONOMY: Record<string, Taxon> = {
   tt88: { docType: 'Thông tư', categories: ['Chế độ kế toán', 'HKD, CNKD'], hasForms: true },
   'so-tay-tndn-2026': { docType: 'Sổ tay', categories: ['Thuế TNDN', 'Quản lý thuế'] },
   'luat-33': { docType: 'Luật', categories: ['Thuế TNDN', 'Thuế TNCN', 'HKD, CNKD', 'Khác'] },
+  'luat-28': { docType: 'Luật', categories: ['Khác', 'HKD, CNKD', 'Thuế TNDN', 'Chế độ kế toán'] },
 }
 
 // Hình dạng nhẹ, serializable để truyền từ Server Component → Client Component
