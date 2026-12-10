@@ -986,6 +986,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
       { targetSlug: 'luat-67', label: 'Căn cứ cấp luật → Luật Thuế TNDN 67/2025/QH15', description: 'Luật Thuế Thu nhập doanh nghiệp số 67/2025/QH15', targetAnchor: 'luat-67_1' },
       { targetSlug: 'luat-108', label: 'Liên quan → Luật Quản lý thuế 108/2025/QH15', description: 'Quy định thanh toán không dùng tiền mặt và hóa đơn điện tử tự động', targetAnchor: 'luat-108_1' },
       { targetSlug: 'nd132', label: 'Liên quan → Nghị định 132/2020 (Giao dịch liên kết)', description: 'Khống chế trần chi phí lãi vay không vượt quá 30% EBITDA', targetAnchor: 'nd132_1' },
+      { targetSlug: 'luat-33', label: 'Cập nhật từ 01/01/2027 → Luật 33/2026/QH16', description: 'Miễn thuế TNDN 3 năm cho DNNVV thành lập mới & nâng ngưỡng tính thuế % DT lên 10 tỷ đồng', targetAnchor: 'luat-33_1' },
     ],
   },
   {

@@ -1212,850 +1212,1432 @@
   "so-tay-tndn-2026": {
     "st_1": [
       {
-        "targetSlug": "nd320",
-        "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4 (bổ sung bởi NĐ 141)",
-        "description": "Quy định miễn thuế DN siêu nhỏ doanh thu ≤ 1 tỷ đồng"
-      },
-      {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_2",
-        "label": "Căn cứ → NĐ 320 Điều 2",
-        "description": "Tiêu chuẩn người nộp thuế và doanh nghiệp siêu nhỏ"
+        "label": "NĐ 320/2025 — Điều 2 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_4",
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế (bổ sung bởi NĐ 141/2026)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Cập nhật từ 01/01/2027 → Luật 33/2026: Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
       }
     ],
     "st_2": [
       {
-        "targetSlug": "nd320",
-        "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4 (bổ sung bởi NĐ 141)",
-        "description": "Quy định miễn thuế DN siêu nhỏ doanh thu ≤ 1 tỷ đồng"
-      },
-      {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_2",
-        "label": "Căn cứ → NĐ 320 Điều 2",
-        "description": "Tiêu chuẩn người nộp thuế và doanh nghiệp siêu nhỏ"
+        "label": "NĐ 320/2025 — Điều 2 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_4",
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế (bổ sung bởi NĐ 141/2026)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Cập nhật từ 01/01/2027 → Luật 33/2026: Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
       }
     ],
     "st_3": [
       {
-        "targetSlug": "nd320",
-        "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4 (bổ sung bởi NĐ 141)",
-        "description": "Quy định miễn thuế DN siêu nhỏ doanh thu ≤ 1 tỷ đồng"
-      },
-      {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_2",
-        "label": "Căn cứ → NĐ 320 Điều 2",
-        "description": "Tiêu chuẩn người nộp thuế và doanh nghiệp siêu nhỏ"
+        "label": "NĐ 320/2025 — Điều 2 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_4",
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế (bổ sung bởi NĐ 141/2026)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Cập nhật từ 01/01/2027 → Luật 33/2026: Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
       }
     ],
     "st_4": [
       {
-        "targetSlug": "nd320",
-        "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4 (bổ sung bởi NĐ 141)",
-        "description": "Quy định miễn thuế DN siêu nhỏ doanh thu ≤ 1 tỷ đồng"
-      },
-      {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_2",
-        "label": "Căn cứ → NĐ 320 Điều 2",
-        "description": "Tiêu chuẩn người nộp thuế và doanh nghiệp siêu nhỏ"
+        "label": "NĐ 320/2025 — Điều 2 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_4",
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế (bổ sung bởi NĐ 141/2026)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Cập nhật từ 01/01/2027 → Luật 33/2026: Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
       }
     ],
     "st_5": [
       {
-        "targetSlug": "nd320",
-        "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4 (bổ sung bởi NĐ 141)",
-        "description": "Quy định miễn thuế DN siêu nhỏ doanh thu ≤ 1 tỷ đồng"
-      },
-      {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_2",
-        "label": "Căn cứ → NĐ 320 Điều 2",
-        "description": "Tiêu chuẩn người nộp thuế và doanh nghiệp siêu nhỏ"
+        "label": "NĐ 320/2025 — Điều 2 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_4",
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế (bổ sung bởi NĐ 141/2026)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Cập nhật từ 01/01/2027 → Luật 33/2026: Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
       }
     ],
     "st_6": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4 (bổ sung bởi NĐ 141)",
-        "description": "Quy định miễn thuế DN siêu nhỏ doanh thu ≤ 1 tỷ đồng"
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế (bổ sung bởi NĐ 141/2026)"
       },
       {
-        "targetSlug": "nd320",
-        "targetAnchor": "nd320_2",
-        "label": "Căn cứ → NĐ 320 Điều 2",
-        "description": "Tiêu chuẩn người nộp thuế và doanh nghiệp siêu nhỏ"
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Cập nhật từ 01/01/2027 → Luật 33/2026: Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
       }
     ],
     "st_7": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4 (bổ sung bởi NĐ 141)",
-        "description": "Quy định miễn thuế DN siêu nhỏ doanh thu ≤ 1 tỷ đồng"
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế (bổ sung bởi NĐ 141/2026)"
       },
       {
-        "targetSlug": "nd320",
-        "targetAnchor": "nd320_2",
-        "label": "Căn cứ → NĐ 320 Điều 2",
-        "description": "Tiêu chuẩn người nộp thuế và doanh nghiệp siêu nhỏ"
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Cập nhật từ 01/01/2027 → Luật 33/2026: Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
       }
     ],
     "st_8": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4 (bổ sung bởi NĐ 141)",
-        "description": "Quy định miễn thuế DN siêu nhỏ doanh thu ≤ 1 tỷ đồng"
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế (bổ sung bởi NĐ 141/2026)"
       },
       {
-        "targetSlug": "nd320",
-        "targetAnchor": "nd320_2",
-        "label": "Căn cứ → NĐ 320 Điều 2",
-        "description": "Tiêu chuẩn người nộp thuế và doanh nghiệp siêu nhỏ"
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Cập nhật từ 01/01/2027 → Luật 33/2026: Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
       }
     ],
     "st_9": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_11",
-        "label": "Căn cứ → NĐ 320 Điều 11",
-        "description": "Biểu thuế suất thuế TNDN theo quy mô doanh thu 15% và 17%"
+        "label": "NĐ 320/2025 — Điều 11 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "rates",
+        "label": "Luật 67/2025 — Điều 10: Thuế suất thuế TNDN"
       }
     ],
     "st_10": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_11",
-        "label": "Căn cứ → NĐ 320 Điều 11",
-        "description": "Biểu thuế suất thuế TNDN theo quy mô doanh thu 15% và 17%"
+        "label": "NĐ 320/2025 — Điều 11 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "rates",
+        "label": "Luật 67/2025 — Điều 10: Thuế suất thuế TNDN"
       }
     ],
     "st_11": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_11",
-        "label": "Căn cứ → NĐ 320 Điều 11",
-        "description": "Biểu thuế suất thuế TNDN theo quy mô doanh thu 15% và 17%"
+        "label": "NĐ 320/2025 — Điều 11 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "rates",
+        "label": "Luật 67/2025 — Điều 10: Thuế suất thuế TNDN"
       }
     ],
     "st_12": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_11",
-        "label": "Căn cứ → NĐ 320 Điều 11",
-        "description": "Biểu thuế suất thuế TNDN theo quy mô doanh thu 15% và 17%"
+        "label": "NĐ 320/2025 — Điều 11 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "rates",
+        "label": "Luật 67/2025 — Điều 10: Thuế suất thuế TNDN"
       }
     ],
     "st_13": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_14": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_15": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_16": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_17": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_18": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_19": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_20": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_21": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_22": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_23": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_8",
-        "label": "Căn cứ → NĐ 320 Điều 8",
-        "description": "Thời điểm và phương pháp xác định doanh thu tính thuế TNDN"
+        "label": "NĐ 320/2025 — Điều 8 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
       }
     ],
     "st_24": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_1",
+        "label": "Luật Quản lý thuế 108/2025 — Hóa đơn điện tử & quản lý thuế"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd254",
+        "targetAnchor": "nd254_1",
+        "label": "NĐ 254/2026 — Hóa đơn điện tử, chứng từ điện tử"
       }
     ],
     "st_25": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_1",
+        "label": "Luật Quản lý thuế 108/2025 — Hóa đơn điện tử & quản lý thuế"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd254",
+        "targetAnchor": "nd254_1",
+        "label": "NĐ 254/2026 — Hóa đơn điện tử, chứng từ điện tử"
       }
     ],
     "st_26": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_27": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_28": [
       {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_20",
+        "label": "NĐ 320/2025 — Điều 20 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9: Các khoản chi được trừ & R&D 200%"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_29": [
       {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_17",
+        "label": "NĐ 320/2025 — Điều 17 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9: Các khoản chi được trừ & R&D 200%"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_22",
+        "label": "NĐ 320/2025 — Điều 22: Trích lập Quỹ phát triển KH&CN"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_30": [
       {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_22",
+        "label": "NĐ 320/2025 — Điều 22 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9: Các khoản chi được trừ & R&D 200%"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_31": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_32": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_33": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_34": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_35": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_36": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_37": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_38": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_39": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_40": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_41": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_42": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_43": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_44": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_45": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_46": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_9",
-        "label": "Căn cứ → NĐ 320 Điều 9",
-        "description": "Các khoản chi phí được trừ khi xác định thu nhập chịu thuế TNDN & ưu đãi R&D 200%"
+        "label": "NĐ 320/2025 — Điều 9 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_3",
+        "label": "TT 20/2026 — Điều 3: Hồ sơ khoản chi được trừ"
       }
     ],
     "st_47": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_48": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_49": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_50": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_51": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_52": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_53": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_54": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_55": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_56": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_57": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_58": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd132",
+        "targetAnchor": "nd132_1",
+        "label": "NĐ 132/2020 — Giao dịch liên kết & trần lãi vay 30% EBITDA"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd255",
+        "targetAnchor": "nd255_1",
+        "label": "NĐ 255/2026 — Giao dịch liên kết (thay NĐ 132 từ 01/07/2026)"
       }
     ],
     "st_59": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_60": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_61": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_62": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_63": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_64": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_65": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_66": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
       }
     ],
     "st_67": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd132",
+        "targetAnchor": "nd132_1",
+        "label": "NĐ 132/2020 — Giao dịch liên kết & trần lãi vay 30% EBITDA"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd255",
+        "targetAnchor": "nd255_1",
+        "label": "NĐ 255/2026 — Giao dịch liên kết (thay NĐ 132 từ 01/07/2026)"
       }
     ],
     "st_68": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd132",
+        "targetAnchor": "nd132_1",
+        "label": "NĐ 132/2020 — Giao dịch liên kết & trần lãi vay 30% EBITDA"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd255",
+        "targetAnchor": "nd255_1",
+        "label": "NĐ 255/2026 — Giao dịch liên kết (thay NĐ 132 từ 01/07/2026)"
       }
     ],
     "st_69": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_10",
-        "label": "Căn cứ → NĐ 320 Điều 10",
-        "description": "Các khoản chi phí không được trừ & giới hạn khống chế nhân sự, tài chính"
+        "label": "NĐ 320/2025 — Điều 10 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd132",
+        "targetAnchor": "nd132_1",
+        "label": "NĐ 132/2020 — Giao dịch liên kết & trần lãi vay 30% EBITDA"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd255",
+        "targetAnchor": "nd255_1",
+        "label": "NĐ 255/2026 — Giao dịch liên kết (thay NĐ 132 từ 01/07/2026)"
       }
     ],
     "st_70": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_7",
-        "label": "Căn cứ → NĐ 320 Điều 7",
-        "description": "Nguyên tắc xác định lỗ và chuyển lỗ liên tục tối đa 5 năm"
+        "targetAnchor": "nd320_3",
+        "label": "NĐ 320/2025 — Điều 3 (căn cứ trực tiếp)"
       }
     ],
     "st_71": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_7",
-        "label": "Căn cứ → NĐ 320 Điều 7",
-        "description": "Nguyên tắc xác định lỗ và chuyển lỗ liên tục tối đa 5 năm"
+        "targetAnchor": "nd320_6",
+        "label": "NĐ 320/2025 — Điều 6 (căn cứ trực tiếp)"
       }
     ],
     "st_72": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_7",
-        "label": "Căn cứ → NĐ 320 Điều 7",
-        "description": "Nguyên tắc xác định lỗ và chuyển lỗ liên tục tối đa 5 năm"
+        "label": "NĐ 320/2025 — Điều 7 (căn cứ trực tiếp)"
       }
     ],
     "st_73": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_7",
-        "label": "Căn cứ → NĐ 320 Điều 7",
-        "description": "Nguyên tắc xác định lỗ và chuyển lỗ liên tục tối đa 5 năm"
+        "label": "NĐ 320/2025 — Điều 7 (căn cứ trực tiếp)"
       }
     ],
     "st_74": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_7",
-        "label": "Căn cứ → NĐ 320 Điều 7",
-        "description": "Nguyên tắc xác định lỗ và chuyển lỗ liên tục tối đa 5 năm"
+        "targetAnchor": "nd320_14",
+        "label": "NĐ 320/2025 — Điều 14 (căn cứ trực tiếp)"
       }
     ],
     "st_75": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_7",
-        "label": "Căn cứ → NĐ 320 Điều 7",
-        "description": "Nguyên tắc xác định lỗ và chuyển lỗ liên tục tối đa 5 năm"
+        "targetAnchor": "nd320_3",
+        "label": "NĐ 320/2025 — Điều 3 (căn cứ trực tiếp)"
       }
     ],
     "st_76": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_77": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_78": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_79": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_80": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_81": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_82": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_83": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_84": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_85": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_86": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_87": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_88": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
-        "label": "Căn cứ → NĐ 320 Điều 4",
-        "description": "Thu nhập được miễn thuế TNDN lĩnh vực xanh, an sinh xã hội"
+        "label": "NĐ 320/2025 — Điều 4 (căn cứ trực tiếp)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế"
       }
     ],
     "st_89": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "targetAnchor": "nd320_23",
+        "label": "NĐ 320/2025 — Điều 23 (căn cứ trực tiếp)"
       }
     ],
     "st_90": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "targetAnchor": "nd320_12",
+        "label": "NĐ 320/2025 — Điều 12: Phương pháp tính thuế & thuế nộp ở nước ngoài"
       }
     ],
     "st_91": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "label": "NĐ 320/2025 — Điều 19 (căn cứ trực tiếp)"
       }
     ],
     "st_92": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "label": "NĐ 320/2025 — Điều 19 (căn cứ trực tiếp)"
       }
     ],
     "st_93": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "label": "NĐ 320/2025 — Điều 19 (căn cứ trực tiếp)"
       }
     ],
     "st_94": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "targetAnchor": "nd320_20",
+        "label": "NĐ 320/2025 — Điều 20 (căn cứ trực tiếp)"
       }
     ],
     "st_95": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "targetAnchor": "nd320_20",
+        "label": "NĐ 320/2025 — Điều 20 (căn cứ trực tiếp)"
       }
     ],
     "st_96": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "targetAnchor": "nd320_20",
+        "label": "NĐ 320/2025 — Điều 20 (căn cứ trực tiếp)"
       }
     ],
     "st_97": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "targetAnchor": "nd320_23",
+        "label": "NĐ 320/2025 — Điều 23 (căn cứ trực tiếp)"
       }
     ],
     "st_98": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "targetAnchor": "nd320_23",
+        "label": "NĐ 320/2025 — Điều 23 (căn cứ trực tiếp)"
       }
     ],
     "st_99": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
-        "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "targetAnchor": "nd320_23",
+        "label": "NĐ 320/2025 — Điều 23 (căn cứ trực tiếp)"
       }
     ],
     "st_100": [
       {
+        "kind": "guidance",
         "targetSlug": "nd320",
         "targetAnchor": "nd320_19",
-        "label": "Căn cứ → NĐ 320 Điều 14–20",
-        "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+        "label": "NĐ 320/2025 — Điều 19 (căn cứ trực tiếp)"
+      }
+    ],
+    "cd_1": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_4",
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập miễn thuế (bổ sung bởi NĐ 141/2026)"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 (từ 01/01/2027) — Miễn thuế 3 năm DNNVV & ngưỡng 10 tỷ đồng"
+      }
+    ],
+    "cd_2": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_11",
+        "label": "NĐ 320/2025 — Điều 11: Thuế suất 15%, 17%, 20%"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "rates",
+        "label": "Luật 67/2025 — Điều 10: Thuế suất thuế TNDN"
+      }
+    ],
+    "cd_3": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_8",
+        "label": "NĐ 320/2025 — Điều 8: Doanh thu tính thuế TNDN"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt20",
+        "targetAnchor": "tt20_5",
+        "label": "TT 20/2026 — Điều 5: Thời điểm xác định doanh thu"
+      }
+    ],
+    "cd_4": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_9",
+        "label": "NĐ 320/2025 — Điều 9: Chi phí được trừ & ngưỡng 5 triệu đồng"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd254",
+        "targetAnchor": "nd254_1",
+        "label": "NĐ 254/2026 — Hóa đơn điện tử, chứng từ điện tử"
+      }
+    ],
+    "cd_5": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_9",
+        "label": "NĐ 320/2025 — Điều 9: Chi phí được trừ & R&D 200%"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_22",
+        "label": "NĐ 320/2025 — Điều 22: Trích lập Quỹ phát triển KH&CN"
+      }
+    ],
+    "cd_6": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_10",
+        "label": "NĐ 320/2025 — Điều 10: Chi phí không được trừ"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd255",
+        "targetAnchor": "nd255_1",
+        "label": "NĐ 255/2026 — Giao dịch liên kết (thay NĐ 132/2020 từ 01/07/2026)"
+      }
+    ],
+    "cd_7": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_7",
+        "label": "NĐ 320/2025 — Điều 7: Xác định lỗ và chuyển lỗ tối đa 5 năm"
+      }
+    ],
+    "cd_8": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_4",
+        "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế"
+      }
+    ],
+    "cd_9": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_19",
+        "label": "NĐ 320/2025 — Điều 19: Thuế suất ưu đãi 10%, 17%"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_20",
+        "label": "NĐ 320/2025 — Điều 20: Thời gian miễn, giảm thuế"
       }
     ]
   },
