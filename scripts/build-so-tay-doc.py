@@ -581,21 +581,32 @@ spec.loader.exec_module(dtl)
 TEMPLATE = dtl.TEMPLATE
 
 EXTRA_CSS = """
+.at{font-size:19px;font-weight:800;color:#0f172a;line-height:1.45;margin:0 0 14px}
 .st-h3{font-size:15px;font-weight:800;color:#1e3a8a;margin:18px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--bd)}
-.st-ans{background:#f8fafc;border-left:4px solid #1e40af;border-radius:0 10px 10px 0;padding:12px 15px;margin:10px 0 12px}
-.st-ans-lbl{font-size:11px;font-weight:800;letter-spacing:.5px;color:#1e40af;text-transform:uppercase;margin-bottom:6px}
-.st-ans p{margin:0 0 8px}.st-ans p:last-child{margin-bottom:0}
+.st-ans{background:#f0fdf4;border:1px solid #bbf7d0;border-left:4px solid #059669;border-radius:0 10px 10px 0;padding:14px 16px;margin:10px 0 14px}
+.st-ans-lbl{display:inline-block;background:linear-gradient(90deg,#059669,#0284c7);color:#ffffff;font-size:12.5px;font-weight:800;letter-spacing:.6px;padding:4px 12px;border-radius:6px;text-transform:uppercase;margin-bottom:10px;box-shadow:0 2px 6px rgba(5,150,105,.2)}
+.st-ans p{margin:0 0 8px;color:#0f172a;line-height:1.75}.st-ans p:last-child{margin-bottom:0}
+.st-verdict{font-weight:800;color:#065f46}
 .st-basis{background:#eff6ff;border:1px solid #bfdbfe;border-radius:9px;padding:10px 14px;margin:10px 0;font-size:13.5px;color:#1e3a8a}
 .st-callout{background:#fff;border:1px solid var(--bd);border-left:4px solid #0ea5e9;border-radius:8px;padding:10px 14px;margin:10px 0}
 .st-callout-t{font-weight:700;color:#0f172a;margin-bottom:4px}
 .st-ext{color:#1d4ed8;font-weight:600;text-decoration:none}.st-ext:hover{text-decoration:underline}
 .st-qlink{display:inline-block;color:#1e40af;background:#eff6ff;border:1px solid #bfdbfe;border-radius:6px;padding:1px 7px;margin:2px 3px 2px 0;font-size:12px;font-weight:600;cursor:pointer;text-decoration:none}
 .st-qlink:hover{background:#dbeafe}
+.sum-art .sum-code{font-weight:800;color:#1e40af}
+.sum-art .sum-title{font-weight:700;color:#0f172a}
+div[id^="sum-st_"] .sum-tldr::before{content:"TRẢ LỜI";display:inline-block;background:linear-gradient(90deg,#059669,#0284c7);color:#ffffff;font-weight:800;font-size:11px;letter-spacing:.5px;padding:2px 8px;border-radius:5px;margin-right:8px;vertical-align:1px}
 """
 
 CUSTOM_RENDER = r"""function linkCau(html){
   return String(html).replace(/Câu\s+(\d+)\b/g,function(m,n){
     return '<a class="st-qlink" onclick="show(\'st_'+n+'\');return false">'+m+'</a>';
+  });
+}
+function fmtAns(ln){
+  var x=fmtPara(ln);
+  return x.replace(/^(•\s*)([^.\n<]{3,90}\.)/,function(m,p,v){
+    return v===v.toUpperCase()?p+'<strong class="st-verdict">'+v+'</strong>':m;
   });
 }
 function renderContent(content,q){
@@ -618,7 +629,7 @@ function renderContent(content,q){
       h+='<h3 class="st-h3">'+e(b.t||'')+'</h3>';
     } else if(b.k==='ans'){
       h+='<div class="st-ans"><div class="st-ans-lbl">TRẢ LỜI</div>';
-      (b.lines||[]).forEach(function(ln){h+='<p>'+fmtPara(ln)+'</p>';});
+      (b.lines||[]).forEach(function(ln){h+='<p>'+fmtAns(ln)+'</p>';});
       h+='</div>';
     } else if(b.k==='basis'){
       h+='<div class="st-basis"><strong>⚖ Căn cứ pháp lý:</strong> '+e(b.t||'')+'</div>';
