@@ -151,6 +151,8 @@ DOCS = {
               'Thông tư 89/2026/TT-BTC — Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị định số 252/2026/NĐ-CP'),
  'tt88'    : ('Thông-tư-88-2021-TT-BTC.docx', 'TT 88/2021', 'Chế độ kế toán hộ kinh doanh, cá nhân kinh doanh',
               'Thông tư 88/2021/TT-BTC — Hướng dẫn chế độ kế toán cho các hộ kinh doanh, cá nhân kinh doanh'),
+ 'luat-33' : ('Luật-33-2026-QH16.docx', 'Luật 33/2026', 'Sửa đổi Luật Thuế TNDN, Thuế SDĐPNN & Thuế TNCN',
+              'Luật 33/2026/QH16 — Sửa đổi, bổ sung một số điều của Luật Thuế TNDN, Luật Thuế sử dụng đất phi nông nghiệp, Luật Thuế TNCN'),
 }
 
 # Ngày hiệu lực chuẩn (override khi parser không bắt được)
@@ -178,6 +180,7 @@ EFF = {
  'tt94':'01/07/2026','tt96':'02/07/2026','tt97':'06/07/2026','cv2927':'11/05/2026',
  'tt89':'01/07/2026',
  'tt88':'01/01/2022',
+ 'luat-33':'01/01/2027',
 }
 
 # Cache .docx convert từ .doc (textutil, macOS)

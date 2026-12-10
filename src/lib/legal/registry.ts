@@ -38,6 +38,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
       { targetSlug: 'tt58', label: 'Điều 10 — Thuế suất 15% DNSN → TT58 Điều 5', description: 'DN siêu nhỏ: xem Điều 5 TT58 về phương pháp nộp thuế', targetAnchor: 'tt58_5' },
       { targetSlug: 'tt152', label: 'Điều 2, 11 — Hộ kinh doanh nộp thuế', description: 'HKD: xem phạm vi và đối tượng áp dụng TT152', targetAnchor: 'tt152_1' },
       { targetSlug: 'tt99', label: 'Điều 12–14 — Ưu đãi thuế → TK 333 TT99', description: 'Hạch toán thuế phải nộp nhà nước (TK 333)', targetAnchor: 's67' },
+      { targetSlug: 'luat-33', label: 'Sửa đổi, bổ sung → Luật 33/2026/QH16 (hiệu lực 01/01/2027)', description: 'Miễn thuế TNDN 3 năm cho DNNVV mới, nâng ngưỡng tính thuế % DT lên 10 tỷ, miễn thuế suất ăn trường học/bệnh viện', targetAnchor: 'luat-33_1' },
     ],
   },
   {
@@ -172,6 +173,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
       { targetSlug: 'luat-09', label: 'Sửa đổi, bổ sung → Luật 09/2026', description: 'Luật 09/2026 sửa đổi Luật TNCN', targetAnchor: 'luat-09_1' },
       { targetSlug: 'luat-108', label: 'Quản lý, kê khai, nộp thuế → Luật QLT 108/2025', description: 'Thủ tục quản lý thuế áp dụng cho TNCN', targetAnchor: 'luat-108_1' },
       { targetSlug: 'tt152', label: 'Hộ/cá nhân kinh doanh → TT 152/2025', description: 'Kế toán hộ kinh doanh nộp thuế', targetAnchor: 'tt152_1' },
+      { targetSlug: 'luat-33', label: 'Sửa đổi, bổ sung → Luật 33/2026/QH16 (hiệu lực 01/01/2027)', description: 'Miễn thuế TNCN suất ăn trường học/bệnh viện; nâng ngưỡng lựa chọn PP tính thuế cá nhân KD lên 10 tỷ đồng/năm', targetAnchor: 'luat-33_3' },
     ],
   },
   {
@@ -984,6 +986,22 @@ export const LEGAL_DOCS: LegalDoc[] = [
       { targetSlug: 'luat-67', label: 'Căn cứ cấp luật → Luật Thuế TNDN 67/2025/QH15', description: 'Luật Thuế Thu nhập doanh nghiệp số 67/2025/QH15', targetAnchor: 'luat-67_1' },
       { targetSlug: 'luat-108', label: 'Liên quan → Luật Quản lý thuế 108/2025/QH15', description: 'Quy định thanh toán không dùng tiền mặt và hóa đơn điện tử tự động', targetAnchor: 'luat-108_1' },
       { targetSlug: 'nd132', label: 'Liên quan → Nghị định 132/2020 (Giao dịch liên kết)', description: 'Khống chế trần chi phí lãi vay không vượt quá 30% EBITDA', targetAnchor: 'nd132_1' },
+    ],
+  },
+  {
+    slug: 'luat-33',
+    title: 'Luật 33/2026/QH16 — Sửa đổi Luật Thuế TNDN, Thuế sử dụng đất phi nông nghiệp, Thuế TNCN',
+    shortTitle: 'Luật 33/2026',
+    description: 'Sửa đổi, bổ sung Luật Thuế TNDN 67/2025 (miễn thuế 3 năm cho DNNVV thành lập mới, nâng ngưỡng doanh thu tính thuế theo % lên 10 tỷ đồng, chi đào tạo chuỗi giá trị, miễn thuế cung cấp suất ăn trường học/bệnh viện), Luật Thuế sử dụng đất phi nông nghiệp 48/2010 (thuế suất 0,2% đất bỏ hoang, 0,15% sai mục đích, bảng giá đất chu kỳ 3 năm) và Luật Thuế TNCN 109/2025 (nâng ngưỡng lựa chọn PP tính thuế cá nhân KD lên 10 tỷ đồng, miễn thuế suất ăn trường học/bệnh viện). Thông qua 20/11/2026, hiệu lực 01/01/2027.',
+    effectiveDate: '2027-01-01',
+    filePath: path.join(process.cwd(), 'src/legal-docs/luat-33/index.html'),
+    theme: 'light',
+    crossRefs: [
+      { targetSlug: 'luat-67', label: 'Văn bản gốc (Điều 1) → Luật Thuế TNDN 67/2025', description: 'Sửa đổi Điều 4, Điều 9, Điều 11, Điều 15 và Điều 18 Luật Thuế TNDN', targetAnchor: 'exempt-income' },
+      { targetSlug: 'luat-109', label: 'Văn bản gốc (Điều 3) → Luật Thuế TNCN 109/2025', description: 'Sửa đổi Điều 5 và Điều 7 Luật Thuế TNCN về miễn thuế và ngưỡng doanh thu 10 tỷ đồng', targetAnchor: 'luat-109_7' },
+      { targetSlug: 'luat-09', label: 'Liên quan → Luật 09/2026 (sửa đổi Luật TNCN, GTGT, TNDN)', description: 'Cùng chuỗi sửa đổi Luật Thuế TNDN 67/2025 và Luật Thuế TNCN 109/2025 trong năm 2026', targetAnchor: 'luat-09_1' },
+      { targetSlug: 'nd320', label: 'Văn bản hướng dẫn TNDN → Nghị định 320/2025', description: 'Hướng dẫn chi tiết thi hành Luật Thuế TNDN 67/2025', targetAnchor: 'nd320_1' },
+      { targetSlug: 'nd253', label: 'Văn bản hướng dẫn TNCN → Nghị định 253/2026', description: 'Hướng dẫn chi tiết thi hành Luật Thuế TNCN 109/2025', targetAnchor: 'nd253_1' },
     ],
   },
   // Thêm văn bản mới: bổ sung object và đặt file HTML vào src/legal-docs/[slug]/index.html

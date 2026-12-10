@@ -50,6 +50,12 @@
         "targetSlug": "tt133",
         "targetAnchor": "tt133_64",
         "label": "TT 133/2016 — Điều 64: TK 642 Chi phí QLKD (SME)"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1.2: Bổ sung chi phí được trừ cho đào tạo, hỗ trợ DNNVV chuỗi giá trị (từ 01/01/2027)"
       }
     ],
     "rates": [
@@ -114,6 +120,12 @@
         "targetSlug": "tt152",
         "targetAnchor": "tt152_6",
         "label": "TT 152/2025 — Điều 6: HKD nộp thuế % doanh thu"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1.3: Nâng ngưỡng doanh thu ≤10 tỷ đồng được lựa chọn tính thuế kê khai hoặc % DT (từ kỳ thuế 2027)"
       }
     ],
     "incentive-rates": [
@@ -148,6 +160,12 @@
         "targetSlug": null,
         "label": "Thay thế Luật Thuế TNDN 14/2008/QH12 và các lần sửa đổi",
         "note": "(chưa nạp vào hệ thống)"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1.5: Sửa đổi khoản 1 Điều 18 điều kiện áp dụng ưu đãi thuế TNDN (từ 01/01/2027)"
       }
     ],
     "exempt-income": [
@@ -156,6 +174,12 @@
         "targetSlug": "nd320",
         "targetAnchor": "nd320_4",
         "label": "NĐ 320/2025 — Điều 4: Thu nhập được miễn thuế"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1.1: Bổ sung miễn thuế TNDN 03 năm cho DNNVV mới thành lập (từ 01/01/2027)"
       }
     ],
     "loss": [
@@ -178,6 +202,14 @@
         "targetSlug": "tt20",
         "targetAnchor": "tt20_9",
         "label": "TT 20/2026 — Điều 9: Nghĩa vụ thuế TSCĐ từ Quỹ KHCN"
+      }
+    ],
+    "incentive-exempt": [
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_1",
+        "label": "Luật 33/2026 — Điều 1.4: Miễn thuế suất ăn trường học/bệnh viện, cơ sở GD không vì lợi nhuận & đơn vị công lập nộp theo % DT"
       }
     ]
   },
@@ -665,6 +697,28 @@
         "targetSlug": "tt87",
         "targetAnchor": "tt87_1",
         "label": "TT 87/2026 — Hướng dẫn chi tiết Luật Thuế TNCN"
+      },
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_3",
+        "label": "Luật 33/2026 — Sửa đổi Điều 5 và Điều 7 Luật Thuế TNCN (từ 01/01/2027)"
+      }
+    ],
+    "luat-109_5": [
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_3",
+        "label": "Luật 33/2026 — Điều 3.1: Bổ sung khoản 5a miễn thuế TNCN thu nhập cung cấp suất ăn trường học, bệnh viện"
+      }
+    ],
+    "luat-109_7": [
+      {
+        "kind": "amendment",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_3",
+        "label": "Luật 33/2026 — Điều 3.2: Nâng ngưỡng doanh thu đến 10 tỷ đồng để cá nhân kinh doanh lựa chọn PP tính thuế (từ kỳ thuế 2027)"
       }
     ]
   },
@@ -687,6 +741,12 @@
         "targetSlug": "nd253",
         "targetAnchor": "nd253_1",
         "label": "NĐ 253/2026 — Hướng dẫn chi tiết Luật Thuế TNCN"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-33",
+        "targetAnchor": "luat-33_3",
+        "label": "Luật 33/2026 — Điều 3: Tiếp tục sửa đổi Điều 7 Luật Thuế TNCN (ngưỡng 10 tỷ đồng)"
       }
     ]
   },
@@ -1996,6 +2056,104 @@
         "targetAnchor": "nd320_19",
         "label": "Căn cứ → NĐ 320 Điều 14–20",
         "description": "Thuế suất ưu đãi 10%, 17%, địa bàn ưu đãi và thời gian miễn giảm thuế"
+      }
+    ]
+  },
+  "luat-33": {
+    "luat-33_1": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "exempt-income",
+        "label": "Luật 67/2025 — Điều 4: Thu nhập được miễn thuế TNDN (bổ sung khoản 14b)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "expenses",
+        "label": "Luật 67/2025 — Điều 9: Chi phí được trừ (sửa điểm b3 khoản 1)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "method",
+        "label": "Luật 67/2025 — Điều 11: Phương pháp tính thuế (ngưỡng 10 tỷ đồng)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "incentive-exempt",
+        "label": "Luật 67/2025 — Điều 15: Các trường hợp miễn, giảm thuế khác"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "transition",
+        "label": "Luật 67/2025 — Điều 18: Điều kiện áp dụng ưu đãi thuế TNDN"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd320",
+        "targetAnchor": "nd320_1",
+        "label": "NĐ 320/2025 — Hướng dẫn chi tiết Luật Thuế TNDN"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_3",
+        "label": "Luật 09/2026 — Điều 3: Bổ sung khoản 14a Điều 4 Luật Thuế TNDN"
+      }
+    ],
+    "luat-33_2": [
+      {
+        "kind": "note",
+        "label": "Văn bản được sửa đổi: Luật Thuế sử dụng đất phi nông nghiệp số 48/2010/QH12 (đã sửa đổi bởi Luật 31/2024/QH15 và Luật 43/2024/QH15)",
+        "note": "— chưa có trong thư viện số"
+      }
+    ],
+    "luat-33_3": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-109",
+        "targetAnchor": "luat-109_5",
+        "label": "Luật 109/2025 — Điều 5: Các trường hợp miễn, giảm thuế TNCN khác (bổ sung khoản 5a)"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-109",
+        "targetAnchor": "luat-109_7",
+        "label": "Luật 109/2025 — Điều 7: Thuế TNCN đối với thu nhập từ kinh doanh (ngưỡng 10 tỷ đồng)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd253",
+        "targetAnchor": "nd253_1",
+        "label": "NĐ 253/2026 — Hướng dẫn chi tiết Luật Thuế TNCN"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-09",
+        "targetAnchor": "luat-09_1",
+        "label": "Luật 09/2026 — Điều 1: Sửa đổi khoản 1 Điều 7 Luật Thuế TNCN"
+      }
+    ],
+    "luat-33_4": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-67",
+        "targetAnchor": "method",
+        "label": "Luật 67/2025 — Áp dụng ngưỡng 10 tỷ đồng từ kỳ tính thuế năm 2027"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-109",
+        "targetAnchor": "luat-109_7",
+        "label": "Luật 109/2025 — Áp dụng ngưỡng 10 tỷ đồng cá nhân KD từ kỳ tính thuế năm 2027"
+      },
+      {
+        "kind": "note",
+        "label": "Bãi bỏ khoản 4 và khoản 5 Điều 10 Nghị quyết 198/2025/QH15 ngày 17/05/2025 về phát triển kinh tế tư nhân",
+        "note": "(từ 01/01/2027)"
       }
     ]
   }

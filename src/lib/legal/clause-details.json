@@ -2764,5 +2764,91 @@
         ]
       }
     ]
+  },
+  "luat-33": {
+    "luat-33_1": [
+      {
+        "match": "miễn thuế thu nhập doanh nghiệp trong 03 năm kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu",
+        "title": "Luật hóa chính sách miễn thuế TNDN 3 năm cho DNNVV mới thành lập",
+        "summary": "Chính sách miễn thuế TNDN 03 năm cho doanh nghiệp nhỏ và vừa thành lập mới trước đây quy định thí điểm tại Nghị quyết 198/2025/QH15 nay được đưa trực tiếp vào <b>khoản 14b Điều 4 Luật Thuế TNDN 67/2025</b>, có hiệu lực ổn định từ 01/01/2027 (đồng thời bãi bỏ khoản 4, 5 Điều 10 NQ 198/2025/QH15).",
+        "links": [
+          {
+            "targetSlug": "luat-67",
+            "targetAnchor": "exempt-income",
+            "label": "Xem Điều 4 Luật Thuế TNDN 67/2025 — Thu nhập được miễn thuế"
+          }
+        ]
+      },
+      {
+        "match": "tổng doanh thu năm không quá 10 tỷ đồng",
+        "title": "Mở rộng ngưỡng tính thuế theo tỷ lệ % doanh thu lên 10 tỷ đồng/năm",
+        "summary": "Từ <b>kỳ tính thuế năm 2027</b>, doanh nghiệp có tổng doanh thu năm ≤ 10 tỷ đồng (tăng mạnh so với ngưỡng 3 tỷ đồng trước đây của doanh nghiệp siêu nhỏ) được <b>chủ động lựa chọn</b> giữa phương pháp kê khai (doanh thu - chi phí) hoặc phương pháp tính theo tỷ lệ % trên doanh thu. Chính phủ sẽ quy định thời gian áp dụng ổn định phương pháp đã chọn.",
+        "links": [
+          {
+            "targetSlug": "luat-67",
+            "targetAnchor": "method",
+            "label": "Xem Điều 11 Luật Thuế TNDN 67/2025 — Phương pháp tính thuế"
+          },
+          {
+            "targetSlug": "tt58",
+            "targetAnchor": "tt58_5",
+            "label": "Tham khảo TT 58/2026 — Kế toán DN siêu nhỏ nộp theo % DT"
+          }
+        ]
+      },
+      {
+        "match": "miễn thuế thu nhập doanh nghiệp tính trên phần thu nhập từ cung cấp suất ăn cho cơ sở giáo dục, cơ sở khám bệnh, chữa bệnh",
+        "title": "Miễn thuế TNDN đối với cung cấp suất ăn trường học, bệnh viện",
+        "summary": "Áp dụng đồng bộ giữa Luật Thuế TNDN (khoản 5a Điều 15) và Luật Thuế TNCN (khoản 5a Điều 5): phần thu nhập từ cung cấp suất ăn cho cơ sở giáo dục, GDNN, GDĐH và cơ sở khám chữa bệnh được miễn thuế từ 01/01/2027. Lưu ý cần hạch toán tách riêng thu nhập từ hoạt động cung cấp suất ăn này.",
+        "links": [
+          {
+            "targetSlug": "luat-33",
+            "targetAnchor": "luat-33_3",
+            "label": "Xem quy định tương ứng cho cá nhân kinh doanh tại Điều 3"
+          }
+        ]
+      }
+    ],
+    "luat-33_2": [
+      {
+        "match": "Đất bỏ hoang áp dụng mức thuế suất 0,2% và không áp dụng hạn mức",
+        "title": "Đánh thuế đất bỏ hoang 0,2% không hạn mức từ 01/07/2027",
+        "summary": "Điểm mới đáng chú ý của Luật Thuế sử dụng đất phi nông nghiệp: đất bỏ hoang (xác định theo Luật Đất đai) chịu thuế suất <b>0,2%</b> và không được áp dụng hạn mức đất ở, hiệu lực từ <b>01/07/2027</b>. Trường hợp đất thuộc dự án đầu tư phân kỳ đã được cơ quan nhà nước có thẩm quyền phê duyệt theo đăng ký của nhà đầu tư thì vẫn hưởng thuế suất thông thường <b>0,03%</b>.",
+        "links": []
+      },
+      {
+        "match": "ổn định theo chu kỳ 03 năm",
+        "title": "Rút ngắn chu kỳ ổn định bảng giá đất tính thuế xuống 03 năm",
+        "summary": "Giá 01m² đất tính thuế theo bảng giá đất ổn định chu kỳ <b>03 năm</b> (thay vì 5 năm trước đây). Quy định này có hiệu lực từ <b>01/01/2028</b>; riêng năm 2027 tiếp tục áp dụng theo chu kỳ ổn định trước liền kề.",
+        "links": []
+      }
+    ],
+    "luat-33_3": [
+      {
+        "match": "đến 10 tỷ đồng được lựa chọn nộp thuế",
+        "title": "Cá nhân kinh doanh doanh thu đến 10 tỷ đồng được chọn PP tính thuế",
+        "summary": "Từ <b>kỳ tính thuế năm 2027</b>, cá nhân kinh doanh có doanh thu năm vượt ngưỡng miễn thuế đến <b>10 tỷ đồng</b> được quyền lựa chọn nộp thuế TNCN theo thu nhập tính thuế (doanh thu - chi phí hợp lý) hoặc theo thuế suất nhân (×) doanh thu tính thuế, đồng bộ với ngưỡng 10 tỷ đồng áp dụng cho doanh nghiệp tại Điều 1.",
+        "links": [
+          {
+            "targetSlug": "luat-109",
+            "targetAnchor": "luat-109_7",
+            "label": "Xem Điều 7 Luật Thuế TNCN 109/2025"
+          },
+          {
+            "targetSlug": "nd253",
+            "targetAnchor": "nd253_1",
+            "label": "Xem NĐ 253/2026 hướng dẫn Luật Thuế TNCN"
+          }
+        ]
+      }
+    ],
+    "luat-33_4": [
+      {
+        "match": "Bãi bỏ khoản 4 và khoản 5",
+        "title": "Bãi bỏ quy định thí điểm tại Nghị quyết 198/2025/QH15",
+        "summary": "Do chính sách miễn thuế TNDN 03 năm cho DNNVV thành lập mới và chi phí đào tạo/hỗ trợ chuỗi giá trị đã được luật hóa chính thức vào Điều 4 và Điều 9 Luật Thuế TNDN tại Điều 1 Luật này, khoản 4 và khoản 5 Điều 10 Nghị quyết 198/2025/QH15 được bãi bỏ từ 01/01/2027 để tránh trùng lặp.",
+        "links": []
+      }
+    ]
   }
 }

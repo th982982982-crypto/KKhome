@@ -206,5 +206,37 @@
       "title": "NĐ 91/2022",
       "anchor": null
     }
+  },
+  {
+    "id": "luat33-amends-luat67",
+    "updatedAt": "2026-12-10",
+    "effectiveDate": "2027-01-01",
+    "summary": "Miễn thuế TNDN 3 năm cho DNNVV mới, nâng ngưỡng tính thuế theo % doanh thu lên 10 tỷ đồng, miễn thuế suất ăn trường học/bệnh viện, chi đào tạo chuỗi giá trị",
+    "original": {
+      "slug": "luat-67",
+      "title": "Luật 67/2025",
+      "anchor": null
+    },
+    "amendment": {
+      "slug": "luat-33",
+      "title": "Luật 33/2026",
+      "anchor": "luat-33_1"
+    }
+  },
+  {
+    "id": "luat33-amends-luat109",
+    "updatedAt": "2026-12-10",
+    "effectiveDate": "2027-01-01",
+    "summary": "Miễn thuế TNCN cung cấp suất ăn trường học/bệnh viện; nâng ngưỡng lựa chọn phương pháp tính thuế cá nhân kinh doanh lên 10 tỷ đồng/năm",
+    "original": {
+      "slug": "luat-109",
+      "title": "Luật 109/2025",
+      "anchor": null
+    },
+    "amendment": {
+      "slug": "luat-33",
+      "title": "Luật 33/2026",
+      "anchor": "luat-33_3"
+    }
   }
 ]
