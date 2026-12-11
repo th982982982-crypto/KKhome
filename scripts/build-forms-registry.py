@@ -50,6 +50,7 @@ FOLDER_TO_SLUG = {
     "Biểu mẫu TT96": "tt96",
     "Biểu mẫu TT88": "tt88",
     "Biểu mẫu TT89": "tt89",
+    "Biểu mẫu TT90": "tt90",
 }
 
 SKIP_PREFIXES = (

@@ -127,7 +127,7 @@ DOCS = {
               'Nghị định 255/2026/NĐ-CP — Quản lý thuế đối với các giao dịch liên kết của doanh nghiệp có quan hệ liên kết'),
  'nd273'   : ('Nghị-định-273-2026-NĐ-CP.docx', 'NĐ 273/2026', 'Kinh doanh hàng miễn thuế (thay NĐ100/2020)',
               'Nghị định 273/2026/NĐ-CP — Kinh doanh hàng miễn thuế'),
- 'tt90'    : ('Thông tư 90_2026_TT-BTC.docx', 'TT 90/2026', 'Đăng ký thuế (thay TT86/2024)',
+ 'tt90'    : ('Thông-tư-90-2026-TT-BTC.docx', 'TT 90/2026', 'Đăng ký thuế (thay TT 86/2024)',
               'Thông tư 90/2026/TT-BTC — Quy định về đăng ký thuế'),
  'tt21'    : ('Thông-tư-21-2026-TT-BTC.docx', 'TT 21/2026', 'Sửa đổi, bổ sung TT 80/2021 (miễn giảm tiền thuê đất, mẫu TNDN)',
               'Thông tư 21/2026/TT-BTC — Sửa đổi, bổ sung một số điều của Thông tư số 80/2021/TT-BTC'),
@@ -218,8 +218,8 @@ def runtext(frag):
     return htmllib.unescape(txt)
 
 def is_bold(p):
-    # bold nếu có <w:b/> hoặc <w:b ...> không bị tắt
-    return bool(re.search(r'<w:b\b(?![^>]*w:val="(?:0|false)")', p))
+    # bold nếu có <w:b/> hoặc <w:b ...> không bị tắt, hoặc character style Strong
+    return bool(re.search(r'<w:b\b(?![^>]*w:val="(?:0|false)")|<w:rStyle\s+w:val="Strong"', p))
 
 def pstyle(p):
     m = re.search(r'<w:pStyle w:val="([^"]+)"', p)
@@ -301,7 +301,19 @@ def parse_docx(path, slug):
         if not t:
             continue
         # Bắt đầu phụ lục/biểu mẫu (Phụ lục, Danh mục — không phân biệt hoa/thường) → dừng (forms làm đợt sau)
+        # Riêng tt90 giữ lại Phụ lục I (Danh mục trạng thái MST) làm mục tra cứu, dừng ở Phụ lục II (52 biểu mẫu)
         if PHULUC_RE.match(t) and len(t) < 50 and is_heading(raw):
+            if slug == 'tt90' and re.match(r'^Phụ\s*lục\s+I\s*$', t, re.IGNORECASE):
+                chuong = 'Phụ lục I — DANH MỤC TRẠNG THÁI MÃ SỐ THUẾ'
+                muc = ''
+                cur = {
+                    'id': f"{slug}_pl1", 'no': 999, 'code': 'Phụ lục I',
+                    'title': 'Phụ lục I. Danh mục trạng thái mã số thuế',
+                    'shortTitle': 'Danh mục trạng thái mã số thuế',
+                    'chuong': chuong, 'muc': '', 'level': 1, 'content': []
+                }
+                outline.append(cur)
+                continue
             break
         if not sign_date:
             ms = re.search(r'(?:Hà Nội|Thành phố Hồ Chí Minh)\s*,?\s*ngày\s+([0-9]{1,2})\s*tháng\s*([0-9]{1,2})\s*năm\s*([0-9]{4})', t)

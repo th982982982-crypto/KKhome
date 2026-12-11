@@ -2070,5 +2070,219 @@
       "code": "01-BK-STK",
       "title": "THÔNG BÁO SỐ TÀI KHOẢN/SỐ HIỆU VÍ ĐIỆN TỬ"
     }
+  ],
+  "tt90": [
+    {
+      "code": "PL1-TTMST",
+      "title": "Danh mục trạng thái mã số thuế (Phụ lục I)"
+    },
+    {
+      "code": "01-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho tổ chức thuộc trường hợp cấp mã số thuế 10 chữ số)"
+    },
+    {
+      "code": "02-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho đơn vị phụ thuộc, địa điểm kinh doanh, tổ chức khác trực tiếp phát sinh nghĩa vụ thuế thuộc trường hợp cấp mã số thuế 13 chữ số)"
+    },
+    {
+      "code": "03-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho hộ gia đình, cá nhân kinh doanh)"
+    },
+    {
+      "code": "04-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho các nhà thầu nước ngoài, nhà thầu phụ nước ngoài/ban điều hành liên danh)"
+    },
+    {
+      "code": "04-1-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho tổ chức, cá nhân khấu trừ, nộp thay thuế)"
+    },
+    {
+      "code": "04-4-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho tổ chức ủy nhiệm thu)"
+    },
+    {
+      "code": "BK01-DKT",
+      "title": "Bảng kê các công ty con, công ty thành viên"
+    },
+    {
+      "code": "BK02-DKT",
+      "title": "Bảng kê các đơn vị phụ thuộc"
+    },
+    {
+      "code": "BK03-DKT",
+      "title": "Bảng kê địa điểm kinh doanh"
+    },
+    {
+      "code": "BK04-DKT",
+      "title": "Bảng kê các nhà thầu nước ngoài, nhà thầu phụ nước ngoài"
+    },
+    {
+      "code": "BK04-1-DKT",
+      "title": "Bảng kê các hợp đồng nhà thầu nước ngoài, nhà thầu phụ nước ngoài nộp thuế thông qua bên Việt Nam"
+    },
+    {
+      "code": "BK05-DKT",
+      "title": "Bảng kê các nhà thầu, nhà đầu tư dầu khí"
+    },
+    {
+      "code": "BK06-DKT",
+      "title": "Bảng kê góp vốn của tổ chức, cá nhân"
+    },
+    {
+      "code": "BK07-DKT",
+      "title": "Bảng kê Chủ sở hữu pháp lý, chủ sở hữu hưởng lợi của công ty nước ngoài có chi nhánh, văn phòng đại diện tại Việt Nam"
+    },
+    {
+      "code": "05-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho cá nhân không kinh doanh trực tiếp đăng ký thuế)"
+    },
+    {
+      "code": "05-DKT-TH",
+      "title": "Tờ khai đăng ký thuế tổng hợp của cá nhân có thu nhập từ tiền lương, tiền công (Dùng cho cơ quan chi trả thu nhập đăng ký cho cá nhân có ủy quyền)"
+    },
+    {
+      "code": "07-XN-NPT-TNCN",
+      "title": "Bảng kê khai về người phải trực tiếp nuôi dưỡng"
+    },
+    {
+      "code": "20-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho cá nhân có thu nhập từ tiền lương, tiền công trực tiếp đăng ký thuế, thay đổi thông tin người phụ thuộc)"
+    },
+    {
+      "code": "20-DKT-TH",
+      "title": "Tờ khai đăng ký thuế tổng hợp người phụ thuộc của cá nhân có thu nhập từ tiền lương, tiền công (Dùng cho cơ quan chi trả thu nhập đăng ký, thay đổi thông tin cho người phụ thuộc có ủy quyền)"
+    },
+    {
+      "code": "06-DKT",
+      "title": "Tờ khai đăng ký thuế (Dùng cho các cơ quan ngoại giao, cơ quan lãnh sự, cơ quan đại diện tổ chức quốc tế)"
+    },
+    {
+      "code": "01-NCCNN",
+      "title": "Tờ khai đăng ký thuế (Dành cho nhà cung cấp nước ngoài có hoạt động kinh doanh trên nền tảng thương mại điện tử và các dịch vụ khác tại Việt Nam đăng ký qua Hệ thống thông tin quản lý thuế của Cục Thuế Việt Nam)"
+    },
+    {
+      "code": "08-MST",
+      "title": "Tờ khai điều chỉnh, bổ sung thông tin đăng ký thuế"
+    },
+    {
+      "code": "30-DKT",
+      "title": "Văn bản đăng ký chuyển địa điểm tại cơ quan thuế nơi người nộp thuế chuyển đến"
+    },
+    {
+      "code": "31-DKT",
+      "title": "Văn bản đăng ký hủy chuyển địa điểm"
+    },
+    {
+      "code": "01-1-NCCNN",
+      "title": "Tờ khai điều chỉnh, bổ sung thông tin đăng ký thuế (Dành cho nhà cung cấp nước ngoài có hoạt động kinh doanh trên nền tảng thương mại điện tử và các dịch vụ khác tại Việt Nam đăng ký qua Hệ thống thông tin quản lý thuế của Cục Thuế Việt Nam)"
+    },
+    {
+      "code": "23-DKT",
+      "title": "Thông báo về việc tạm ngừng hoạt động, kinh doanh/tiếp tục hoạt động, kinh doanh trở lại trước thời hạn"
+    },
+    {
+      "code": "24-DKT",
+      "title": "Văn bản đề nghị chấm dứt hiệu lực mã số thuế"
+    },
+    {
+      "code": "25-DKT",
+      "title": "Văn bản đề nghị khôi phục mã số thuế"
+    },
+    {
+      "code": "41-UQ-DKT",
+      "title": "Giấy ủy quyền đăng ký thuế"
+    },
+    {
+      "code": "10-MST",
+      "title": "Giấy chứng nhận đăng ký thuế"
+    },
+    {
+      "code": "11-MST",
+      "title": "Thông báo mã số thuế nộp thay"
+    },
+    {
+      "code": "14-MST",
+      "title": "Thông báo mã số thuế cá nhân"
+    },
+    {
+      "code": "15-BB-XMHD",
+      "title": "Biên bản xác minh tình trạng hoạt động của người nộp thuế tại địa chỉ đã đăng ký"
+    },
+    {
+      "code": "16-TB-DKT",
+      "title": "Thông báo về việc người nộp thuế không hoạt động tại địa chỉ đã đăng ký"
+    },
+    {
+      "code": "09-MST",
+      "title": "Thông báo về việc người nộp thuế chuyển địa điểm"
+    },
+    {
+      "code": "17-TB-DKT",
+      "title": "Thông báo về việc người nộp thuế ngừng hoạt động và đang làm thủ tục chấm dứt hiệu lực mã số thuế"
+    },
+    {
+      "code": "18-TB-DKT",
+      "title": "Thông báo về việc người nộp thuế chấm dứt hiệu lực mã số thuế"
+    },
+    {
+      "code": "19-TB-DKT",
+      "title": "Thông báo về việc khôi phục mã số thuế"
+    },
+    {
+      "code": "19-1-TB-DKT",
+      "title": "Thông báo về việc các nghĩa vụ thuế phải hoàn thành trước khi khôi phục mã số thuế"
+    },
+    {
+      "code": "26-TB-DKT",
+      "title": "Thông báo về việc đơn vị chủ quản được nhận diện không hoạt động tại địa chỉ đã đăng ký"
+    },
+    {
+      "code": "27-TB-DKT",
+      "title": "Thông báo về việc chấp thuận/không chấp thuận tạm ngừng hoạt động, kinh doanh/tiếp tục hoạt động, kinh doanh trở lại trước thời hạn"
+    },
+    {
+      "code": "28-TB-DKT",
+      "title": "Thông báo về việc người nộp thuế hoàn thành nghĩa vụ thuế để nộp hồ sơ giải thể/chấm dứt hoạt động đến cơ quan đăng ký kinh doanh"
+    },
+    {
+      "code": "29-TB-DKT",
+      "title": "Thông báo về việc yêu cầu người nộp thuế nộp hồ sơ chấm dứt hiệu lực mã số thuế"
+    },
+    {
+      "code": "33-TB-DKT",
+      "title": "Thông báo về việc tạm ngừng hoạt động, kinh doanh theo đơn vị chủ quản"
+    },
+    {
+      "code": "34-TB-DKT",
+      "title": "Thông báo về việc tiếp tục hoạt động, kinh doanh trở lại trước thời hạn theo đơn vị chủ quản"
+    },
+    {
+      "code": "35-TB-DKT",
+      "title": "Thông báo về việc chấm dứt hiệu lực mã số thuế theo đơn vị chủ quản"
+    },
+    {
+      "code": "36-TB-DKT",
+      "title": "Thông báo về việc xác nhận người nộp thuế hủy chuyển địa điểm"
+    },
+    {
+      "code": "37-TB-DKT",
+      "title": "Thông báo về việc khôi phục mã số thuế theo đơn vị chủ quản"
+    },
+    {
+      "code": "38-TB-DKT",
+      "title": "Thông báo về việc người nộp thuế không được khôi phục mã số thuế"
+    },
+    {
+      "code": "39-TB-DKT",
+      "title": "Thông báo về việc chuyển nghĩa vụ thuế của người nộp thuế"
+    },
+    {
+      "code": "40-TB-DKT",
+      "title": "Thông báo về việc cá nhân/người phụ thuộc không có thông tin trên Cơ sở dữ liệu quốc gia về dân cư (hoặc không cấp MST cho cá nhân/người phụ thuộc) đăng ký thuế qua cơ quan chi trả thu nhập"
+    },
+    {
+      "code": "42-TB-DKT",
+      "title": "Thông báo về việc người nộp thuế thuộc trường hợp phải kiểm tra tại trụ sở của người nộp thuế khi chuyển địa điểm"
+    }
   ]
 }

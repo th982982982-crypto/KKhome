@@ -802,6 +802,22 @@
         "targetAnchor": "nd252_1",
         "label": "NĐ 252/2026 — Hướng dẫn chung thi hành Luật Quản lý thuế"
       }
+    ],
+    "luat-108_10": [
+      {
+        "kind": "guidance",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_4",
+        "label": "TT 90/2026 — Điều 4, 6, 7: Chi tiết đối tượng, hồ sơ đăng ký thuế (52 biểu mẫu)"
+      }
+    ],
+    "luat-108_11": [
+      {
+        "kind": "guidance",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_5",
+        "label": "TT 90/2026 — Điều 5, 37 & Phụ lục I: Cấu trúc MST, Số định danh cá nhân & 10 trạng thái MST"
+      }
     ]
   },
   "luat-38": {
@@ -901,6 +917,14 @@
         "targetSlug": "nd68",
         "targetAnchor": "nd68_1",
         "label": "NĐ 68/2026 — Chính sách & quản lý thuế"
+      }
+    ],
+    "tt18_3": [
+      {
+        "kind": "related",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_21",
+        "label": "TT 90/2026 — Điều 21, 23, 25, 27: Đăng ký, thay đổi, tạm ngừng, chấm dứt địa điểm KD của HKD"
       }
     ]
   },
@@ -1159,6 +1183,22 @@
         "targetSlug": "nd254",
         "targetAnchor": "nd254_1",
         "label": "NĐ 254/2026 — Hướng dẫn hóa đơn điện tử (song song, cùng hướng dẫn Luật QLT)"
+      }
+    ],
+    "nd252_40": [
+      {
+        "kind": "guidance",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_9",
+        "label": "TT 90/2026 — Điều 7.8 & Điều 9.1.b.3: Hồ sơ ĐKT (01/NCCNN) & thay đổi thông tin (01-1/NCCNN) của NCCNN"
+      }
+    ],
+    "nd252_45": [
+      {
+        "kind": "guidance",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_5",
+        "label": "TT 90/2026 — Điều 5.2.e & Điều 7.6.c: Cấp MST nộp thay 10 chữ số (04.1-ĐKT, 11-MST) cho sàn TMĐT"
       }
     ]
   },
@@ -2890,6 +2930,12 @@
         "targetSlug": "luat-33",
         "targetAnchor": "luat-33_1",
         "label": "Luật 33/2026 — Miễn thuế TNDN 3 năm & ngưỡng 10 tỷ đồng lựa chọn PP tính thuế"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_28",
+        "label": "TT 90/2026 — Điều 27–29: Chấm dứt MST hộ kinh doanh & cam kết kế thừa nghĩa vụ thuế khi chuyển lên DNNVV"
       }
     ],
     "luat-28_22": [
@@ -2917,6 +2963,330 @@
         "kind": "note",
         "label": "Thay thế Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 (đã sửa đổi bởi Luật 64/2020/QH14)",
         "note": "từ 01/07/2027 (riêng Điều 4 áp dụng thuế từ 01/01/2027)"
+      }
+    ]
+  },
+  "tt90": {
+    "tt90_1": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_10",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 10: Đăng ký thuế"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_11",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 11: Mã số thuế"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_40",
+        "label": "NĐ 252/2026 — Điều 40: Nhà cung cấp nước ngoài trực tiếp khai, nộp thuế"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_45",
+        "label": "NĐ 252/2026 — Điều 45: ĐKT & cấp MST riêng nộp thay cho chủ quản sàn TMĐT"
+      }
+    ],
+    "tt90_4": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_10",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 10: Phạm vi & đối tượng ĐKT"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_40",
+        "label": "NĐ 252/2026 — Điều 40: Nhà cung cấp nước ngoài (NCCNN)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_42",
+        "label": "NĐ 252/2026 — Điều 42: Cá nhân không cư trú KD trên sàn TMĐT"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_43",
+        "label": "NĐ 252/2026 — Điều 43: Chủ quản sàn TMĐT khấu trừ, nộp thay thuế"
+      }
+    ],
+    "tt90_5": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_11",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 11: Mã số thuế & Số định danh cá nhân"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_43",
+        "label": "NĐ 252/2026 — Điều 43, 45: MST nộp thay của sàn TMĐT & NCCNN"
+      }
+    ],
+    "tt90_6": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_50",
+        "label": "NĐ 252/2026 — Điều 50: Giao dịch điện tử trong quản lý thuế"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt89",
+        "targetAnchor": "tt89_1",
+        "label": "TT 89/2026 — Thông tư về quản lý thuế (Mẫu 01/TB-TĐT, 01/TB-BSTT-NNT)"
+      }
+    ],
+    "tt90_7": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_6",
+        "label": "NĐ 252/2026 — Điều 6: Thời hạn đăng ký thuế lần đầu"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "luat-59",
+        "targetAnchor": "luat-59_1",
+        "label": "Luật Doanh nghiệp 59/2020 — Cơ chế đăng ký doanh nghiệp liên thông"
+      }
+    ],
+    "tt90_10": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_22",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 22: Kiểm tra thuế tại trụ sở NNT rủi ro cao"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt94",
+        "targetAnchor": "tt94_1",
+        "label": "TT 94/2026 — Quản lý tuân thủ, quản lý rủi ro xác định NNT rủi ro cao"
+      }
+    ],
+    "tt90_11": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_6",
+        "label": "NĐ 252/2026 — Điều 6 & Điều 7: Thời hạn, trách nhiệm khi tạm ngừng kinh doanh"
+      }
+    ],
+    "tt90_14": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_7",
+        "label": "NĐ 252/2026 — Điều 7: Trách nhiệm hoàn thành nghĩa vụ trước khi chấm dứt MST"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "nd254",
+        "targetAnchor": "nd254_1",
+        "label": "NĐ 254/2026 — Nghĩa vụ về hóa đơn điện tử khi chấm dứt hoạt động"
+      }
+    ],
+    "tt90_16": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_15",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 15 & Điều 21: Xử lý nộp thừa, xóa tiền thuế nợ"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt94",
+        "targetAnchor": "tt94_1",
+        "label": "TT 94/2026 — Phân loại rủi ro trong ĐK hóa đơn điện tử, ĐKKD, ĐKT"
+      }
+    ],
+    "tt90_17": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_7",
+        "label": "NĐ 252/2026 — Điều 7: Nghĩa vụ phải hoàn thành trước khi khôi phục MST"
+      }
+    ],
+    "tt90_21": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd68",
+        "targetAnchor": "nd68_8",
+        "label": "NĐ 68/2026 — Điều 8.4.đ: Thông báo địa điểm kinh doanh của HKD, CNKD"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt18",
+        "targetAnchor": "tt18_3",
+        "label": "TT 18/2026 — Điều 3.1: Thủ tục thông báo địa điểm kinh doanh HKD, CNKD"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd253",
+        "targetAnchor": "nd253_47",
+        "label": "NĐ 253/2026 — Điều 47.2.đ: Người phụ thuộc trực tiếp nuôi dưỡng (07/XN-NPT-TNCN)"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_42",
+        "label": "NĐ 252/2026 — Điều 42: Cá nhân không cư trú trực tiếp đăng ký thuế TMĐT"
+      }
+    ],
+    "tt90_23": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd68",
+        "targetAnchor": "nd68_8",
+        "label": "NĐ 68/2026 — Điều 8.4.đ: Thay đổi địa chỉ địa điểm kinh doanh HKD, CNKD"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt18",
+        "targetAnchor": "tt18_3",
+        "label": "TT 18/2026 — Điều 3.1: Thông báo thay đổi địa điểm kinh doanh HKD"
+      }
+    ],
+    "tt90_24": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_22",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 22: Kiểm tra trụ sở NNT rủi ro cao khi chuyển địa điểm"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt94",
+        "targetAnchor": "tt94_1",
+        "label": "TT 94/2026 — Quản lý tuân thủ và rủi ro thuế"
+      }
+    ],
+    "tt90_25": [
+      {
+        "kind": "guidance",
+        "targetSlug": "nd68",
+        "targetAnchor": "nd68_8",
+        "label": "NĐ 68/2026 — Điều 8.4.đ: Tạm ngừng địa điểm kinh doanh HKD, CNKD"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt18",
+        "targetAnchor": "tt18_3",
+        "label": "TT 18/2026 — Điều 3.1: Thông báo tạm ngừng địa điểm kinh doanh"
+      }
+    ],
+    "tt90_27": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-28",
+        "targetAnchor": "luat-28_20",
+        "label": "Luật 28/2026 — Điều 20: Chính sách hỗ trợ HKD chuyển đổi lên doanh nghiệp"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "tt18",
+        "targetAnchor": "tt18_3",
+        "label": "TT 18/2026 — Điều 3.1: Chấm dứt địa điểm kinh doanh HKD, CNKD"
+      }
+    ],
+    "tt90_28": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-28",
+        "targetAnchor": "luat-28_20",
+        "label": "Luật 28/2026 — Điều 20: Kế thừa nghĩa vụ & gói hỗ trợ 36 tháng cho HKD lên DNNVV"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_27",
+        "label": "NĐ 252/2026 — Điều 27: Hoàn thành nghĩa vụ nộp thuế của cá nhân chết/mất tích"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_21",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 21: Xóa tiền thuế nợ"
+      }
+    ],
+    "tt90_29": [
+      {
+        "kind": "related",
+        "targetSlug": "luat-28",
+        "targetAnchor": "luat-28_20",
+        "label": "Luật 28/2026 — Điều 20: Hộ kinh doanh chuyển đổi thành doanh nghiệp nhỏ và vừa"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt58",
+        "targetAnchor": "tt58_1",
+        "label": "TT 58/2026 — Kế toán DN siêu nhỏ áp dụng sau khi HKD chuyển đổi lên DN"
+      }
+    ],
+    "tt90_33": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_11",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 11.5: Tra cứu & sử dụng mã số thuế"
+      },
+      {
+        "kind": "guidance",
+        "targetSlug": "nd252",
+        "targetAnchor": "nd252_4",
+        "label": "NĐ 252/2026 — Điều 4 & Điều 8: Công khai thông tin NNT & sử dụng MST"
+      }
+    ],
+    "tt90_36": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_52",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 52.4: Lộ trình giao dịch điện tử"
+      },
+      {
+        "kind": "replaces",
+        "label": "Thay thế toàn bộ Thông tư số 86/2024/TT-BTC ngày 23/12/2024 và bãi bỏ Điều 10 Thông tư số 40/2025/TT-BTC kể từ 01/07/2026"
+      }
+    ],
+    "tt90_37": [
+      {
+        "kind": "guidance",
+        "targetSlug": "luat-108",
+        "targetAnchor": "luat-108_11",
+        "label": "Luật Quản lý thuế 108/2025 — Điều 11.1: Sử dụng số định danh cá nhân làm MST"
+      }
+    ],
+    "tt90_pl1": [
+      {
+        "kind": "related",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_16",
+        "label": "Điều 16 TT 90/2026 — Quy trình trạng thái 09 (chờ xác minh) và trạng thái 06"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_33",
+        "label": "Điều 33 TT 90/2026 — Công khai trạng thái MST 03, 05, 06"
+      },
+      {
+        "kind": "related",
+        "targetSlug": "tt90",
+        "targetAnchor": "tt90_37",
+        "label": "Điều 37 TT 90/2026 — Xử lý trạng thái 10 (chờ cập nhật số định danh cá nhân)"
       }
     ]
   }

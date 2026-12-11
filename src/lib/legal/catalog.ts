@@ -4,7 +4,7 @@
 import type { LegalDoc } from './registry'
 
 // Cập nhật mỗi khi thêm/sửa văn bản mới vào registry
-export const REGISTRY_UPDATED_AT = '2026-12-10'
+export const REGISTRY_UPDATED_AT = '2026-12-11'
 
 export type DocType =
   | 'Luật'
@@ -147,7 +147,7 @@ export const DOC_TAXONOMY: Record<string, Taxon> = {
   // Đợt bổ sung 2026-07 (Tổng hợp 2)
   nd255: { docType: 'Nghị định', categories: ['Quản lý thuế'], hasForms: true },
   nd273: { docType: 'Nghị định', categories: ['Thuế XNK'], hasForms: true },
-  tt90: { docType: 'Thông tư', categories: ['Quản lý thuế', 'HKD, CNKD'] },
+  tt90: { docType: 'Thông tư', categories: ['Quản lý thuế', 'HKD, CNKD', 'Thuế TNCN', 'Thuế Nhà thầu (FCT)'], hasForms: true },
   tt21: { docType: 'Thông tư', categories: ['Thuế TNDN', 'Quản lý thuế'], hasForms: true },
   tt74: { docType: 'Thông tư', categories: ['Khác'] },
   tt85: { docType: 'Thông tư', categories: ['Thuế XNK'], hasForms: true },

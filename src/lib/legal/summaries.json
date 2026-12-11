@@ -15886,5 +15886,316 @@
         "Các quỹ đầu tư cho DNNVV khởi nghiệp sáng tạo thành lập trước 01/07/2027 tiếp tục hoạt động theo quy định của Chính phủ. Quốc hội khóa XVI thông qua ngày 20/11/2026."
       ]
     }
+  },
+  "tt90": {
+    "tt90_1": {
+      "tldr": "Quy định phạm vi điều chỉnh của Thông tư 90/2026/TT-BTC hướng dẫn chi tiết Luật Quản lý thuế 108/2025/QH15 (Điều 10, 11) và Nghị định 252/2026/NĐ-CP (Điều 40, 45) về đăng ký thuế và mã số thuế.",
+      "points": [
+        "Chi tiết khoản 1, 3 Điều 10 Luật QLT 108/2025 về phạm vi đăng ký thuế và các trường hợp đăng ký thuế trực tiếp với cơ quan thuế; khoản 1–4 Điều 11 về mã số thuế.",
+        "Chi tiết điểm b khoản 1 Điều 40 NĐ 252/2026 về thay đổi thông tin đăng ký thuế của nhà cung cấp nước ngoài (NCCNN).",
+        "Chi tiết điểm a khoản 1 Điều 45 NĐ 252/2026 về đăng ký thuế và cấp mã số thuế riêng để khai, nộp thay thuế của chủ quản sàn TMĐT trong nước và tổ chức kinh tế số khác."
+      ]
+    },
+    "tt90_2": {
+      "tldr": "Áp dụng đối với người nộp thuế, cơ quan quản lý thuế, công chức quản lý thuế và các cơ quan nhà nước, tổ chức, cá nhân có liên quan đến công tác đăng ký thuế.",
+      "points": [
+        "Bao gồm mọi tổ chức, doanh nghiệp, HTX, hộ kinh doanh, hộ gia đình, cá nhân (cư trú và không cư trú) phát sinh nghĩa vụ thuế tại Việt Nam.",
+        "Bao gồm cơ quan thuế các cấp, cơ quan đăng ký kinh doanh, cơ quan công an và các cơ quan, tổ chức liên quan."
+      ]
+    },
+    "tt90_3": {
+      "tldr": "Giải thích 11 khái niệm cốt lõi phục vụ đăng ký thuế như đơn vị độc lập, đơn vị chủ quản, đơn vị phụ thuộc, địa điểm kinh doanh, cơ quan chi trả thu nhập và Hệ thống ứng dụng đăng ký thuế.",
+      "points": [
+        "Phân định rõ đơn vị độc lập (tự chịu trách nhiệm toàn bộ nghĩa vụ thuế), đơn vị chủ quản (chịu trách nhiệm cả nghĩa vụ của đơn vị phụ thuộc) và đơn vị phụ thuộc (chi nhánh, VPĐD, địa điểm hoạt động).",
+        "Định nghĩa riêng địa điểm kinh doanh của DN/HTX và địa điểm kinh doanh của HKD, cá nhân kinh doanh (cửa hàng, cửa hiệu, nơi kinh doanh cụ thể).",
+        "Thống nhất tên gọi dùng chung: 'hợp tác xã' (gồm cả liên hiệp HTX), 'hệ thống thông tin về đăng ký kinh doanh', 'giấy chứng nhận đăng ký kinh doanh'."
+      ]
+    },
+    "tt90_4": {
+      "tldr": "Phân chia đối tượng đăng ký thuế thành 2 nhóm (liên thông một cửa và trực tiếp với cơ quan thuế) và liệt kê chi tiết 15 nhóm đối tượng đăng ký thuế trực tiếp với cơ quan thuế.",
+      "points": [
+        "Nhóm liên thông một cửa (khoản 2 Điều 10 Luật 108): DN, HTX, tổ hợp tác thuộc diện ĐKKD, hộ kinh doanh đăng ký cùng ĐKKD.",
+        "Nhóm đăng ký trực tiếp CQT (15 điểm a–p): tổ chức kinh tế chuyên ngành, đơn vị sự nghiệp, tổ chức hoàn thuế GTGT/ODA/ngoại giao, nhà cung cấp nước ngoài (miễn ĐKT nếu toàn bộ doanh thu VN đã được khấu trừ, nộp thay), cá nhân không cư trú KD trên sàn TMĐT không có chức năng đặt hàng/thanh toán, nhà thầu nước ngoài.",
+        "Bao gồm tổ chức/cá nhân khấu trừ nộp thay (nhà thầu NN, NCCNN, chủ quản sàn TMĐT có chức năng đặt hàng & thanh toán, hợp tác kinh doanh với cá nhân), hợp đồng dầu khí, HKD/CNKD không phải ĐKKD, cá nhân có TN chịu thuế TNCN, người phụ thuộc, tổ chức ủy nhiệm thu và tổ chức kê khai thuế tối thiểu toàn cầu."
+      ]
+    },
+    "tt90_5": {
+      "tldr": "Quy định cấu trúc mã số thuế (10 chữ số và 13 chữ số N1..N10 - N11N12N13), nguyên tắc cấp MST duy nhất và quy định cấp MST riêng cho NCCNN, sàn TMĐT nộp thay, nhà thầu, dầu khí và thuế tối thiểu toàn cầu.",
+      "points": [
+        "MST 10 chữ số cho tổ chức độc lập, cá nhân nước ngoài hoặc người VN ở nước ngoài không có số định danh cá nhân; MST 13 chữ số cho đơn vị phụ thuộc, nhà thầu dầu khí, nhà thầu NN nộp qua bên VN.",
+        "Tổ chức/cá nhân khấu trừ nộp thay (sàn TMĐT, bên VN nộp thay nhà thầu, hợp tác KD với cá nhân) được cấp MST nộp thay 10 chữ số riêng; tự động cập nhật trạng thái theo MST chính mà không phải nộp hồ sơ riêng.",
+        "NCCNN được cấp MST 10 chữ số (sử dụng trực tiếp khai nộp hoặc khấu trừ nộp thay trên nền tảng); tổ chức kê khai thuế tối thiểu toàn cầu được cấp MST 10 chữ số riêng (theo Điều 15 NĐ 236/2025).",
+        "Mỗi tổ chức/cá nhân chỉ có 01 MST duy nhất (không tái sử dụng); MST người phụ thuộc cũng là MST cá nhân khi phát sinh nghĩa vụ thuế; giữ nguyên MST khi chuyển đổi loại hình, bán, tặng cho, thừa kế."
+      ]
+    },
+    "tt90_6": {
+      "tldr": "Quy định các loại hồ sơ đăng ký thuế, phương thức nộp (liên thông ĐKKD, điện tử bắt buộc là chủ yếu, hoặc bản giấy trong trường hợp đặc biệt) và quy trình, thời hạn tiếp nhận.",
+      "points": [
+        "Hồ sơ trực tiếp CQT nộp điện tử qua Cổng DVCQG, VNeID hoặc Hệ thống TTQLT; xác thực điện tử (gồm sinh trắc học theo lộ trình); bản sao giấy tờ là bản sao điện tử.",
+        "Thời hạn thông báo tiếp nhận/không tiếp nhận hồ sơ điện tử (Mẫu 01/TB-TĐT): 01 ngày làm việc; hồ sơ gửi bưu chính cần giải trình bổ sung (Mẫu 01/TB-BSTT-NNT): 02 ngày làm việc.",
+        "Hồ sơ qua cơ quan ĐKKD được Hệ thống ứng dụng ĐKT tự động kiểm tra, cấp MST hoặc đồng bộ kết quả hoàn thành nghĩa vụ thuế khi chuyển trụ sở, giải thể, chia tách, sáp nhập."
+      ]
+    },
+    "tt90_7": {
+      "tldr": "Quy định địa điểm nộp và thành phần hồ sơ đăng ký thuế lần đầu đối với tất cả các nhóm tổ chức (liên thông ĐKKD, tổ chức kinh tế, ĐVPT, ngoại giao, nhà thầu nước ngoài, nộp thay, dầu khí, NCCNN, GMT).",
+      "points": [
+        "Tổ chức kinh tế, tổ chức khác: dùng Mẫu 01-ĐKT (độc lập/chủ quản) hoặc 02-ĐKT (ĐVPT) kèm các bảng kê BK01..BK07-ĐKT (đặc biệt BK07-ĐKT khai chủ sở hữu pháp lý, chủ sở hữu hưởng lợi của công ty nước ngoài có CN/VPĐD tại VN); bí mật nhà nước không phải nộp bản sao quyết định thành lập.",
+        "Cơ quan ngoại giao dùng Mẫu 06-ĐKT; nhà thầu NN trực tiếp dùng 04-ĐKT; tổ chức khấu trừ nộp thay (gồm sàn TMĐT, hợp tác KD với cá nhân) dùng 04.1-ĐKT (+ BK04.1-ĐKT nếu nộp thay nhà thầu); ủy nhiệm thu dùng 04.4-ĐKT.",
+        "Dầu khí nộp tại Thuế tỉnh/TP hoặc Chi cục Thuế DN lớn (01-ĐKT + BK05-ĐKT; nhà thầu dầu khí/PVN dùng 02-ĐKT); NCCNN nộp điện tử Mẫu 01/NCCNN; tổ chức chịu thuế tối thiểu toàn cầu thực hiện theo Điều 15 NĐ 236/2025."
+      ]
+    },
+    "tt90_8": {
+      "tldr": "Quy định cấp Giấy chứng nhận đăng ký thuế (10-MST) hoặc Thông báo MST nộp thay (11-MST) bản điện tử ký số trong thời hạn 03 ngày làm việc.",
+      "points": [
+        "Cấp Giấy chứng nhận ĐKT Mẫu 10-MST cho tổ chức thông thường; cấp Thông báo MST nộp thay Mẫu 11-MST cho tổ chức khấu trừ nộp thay và ủy nhiệm thu.",
+        "Thời hạn xử lý và trả kết quả bản điện tử qua Cổng DVCQG, VNeID, Hệ thống TTQLT và email người đại diện pháp luật: 03 ngày làm việc kể từ ngày nhận đủ hồ sơ.",
+        "Bản điện tử ký số bởi người có thẩm quyền hoặc cơ quan thuế có giá trị pháp lý như bản giấy."
+      ]
+    },
+    "tt90_9": {
+      "tldr": "Quy định địa điểm nộp và hồ sơ thông báo thay đổi thông tin đăng ký thuế của tổ chức trong 02 trường hợp: không thay đổi và làm thay đổi cơ quan thuế quản lý trực tiếp.",
+      "points": [
+        "Không đổi CQT quản lý: DN/HTX liên thông qua CQĐKKD; tổ chức trực tiếp CQT nộp Mẫu 08-MST (+ bản sao giấy phép nếu đổi); NCCNN nộp Mẫu 01-1/NCCNN qua Hệ thống TTQLT.",
+        "Đổi trụ sở làm thay đổi CQT quản lý (trừ đổi do địa giới hành chính/phân công lại): phải nộp Mẫu 08-MST tại CQT nơi chuyển đi trước để nhận Thông báo chuyển địa điểm 09-MST.",
+        "Sau khi có 09-MST: DN liên thông nộp thay đổi tại CQĐKKD; tổ chức trực tiếp CQT nộp Mẫu 30/ĐKT tại CQT nơi chuyển đến trong thời hạn 10 ngày làm việc."
+      ]
+    },
+    "tt90_10": {
+      "tldr": "Quy định thời hạn xử lý thay đổi thông tin (2–3 ngày làm việc), thủ tục kiểm tra tại trụ sở đối với NNT rủi ro cao trước khi chuyển địa điểm (42/TB-ĐKT) và chế tài xử lý khi không hoàn tất chuyển địa điểm.",
+      "points": [
+        "Đổi thông tin không có trên GCNĐKT: 02 ngày làm việc; có trên GCNĐKT/TB MST: 03 ngày làm việc (cấp bản điện tử mới).",
+        "Chuyển địa điểm: nếu NNT rủi ro cao phải kiểm tra trụ sở, CQT gửi Mẫu 42/TB-ĐKT trong 02 ngày làm việc và ra 09-MST trong 05 ngày làm việc sau kết luận/QĐ xử phạt; trường hợp không kiểm tra ra 09-MST trong 07 ngày làm việc; nơi chuyển đến cấp mới trong 03 ngày làm việc.",
+        "Trong 10 ngày làm việc sau 09-MST, nếu không chuyển phải nộp hủy chuyển 31/ĐKT (CQT xác nhận 36/TB-ĐKT trong 03 ngày); nếu quá hạn không nộp/không hủy, CQT nơi đến đôn đốc 01/TB-BSTT-NNT, quá 10 ngày làm việc tiếp sẽ xác minh thực tế 15/BB-XMHĐ và có thể ra Thông báo 16/TB-ĐKT (trạng thái 06)."
+      ]
+    },
+    "tt90_11": {
+      "tldr": "Quy định thủ tục thông báo tạm ngừng hoặc tiếp tục hoạt động trở lại trước thời hạn của tổ chức (Mẫu 23/ĐKT) và điều kiện bắt buộc đối với NNT đang ở trạng thái 06.",
+      "points": [
+        "Tổ chức không thuộc diện ĐKKD gửi Thông báo Mẫu 23/ĐKT đến CQT quản lý trực tiếp theo thời hạn tại điểm g.2/g.4 khoản 3 Điều 6 NĐ 252/2026.",
+        "DN, HTX, tổ hợp tác đang bị thông báo không hoạt động tại địa chỉ đã đăng ký (trạng thái 06) BẮT BUỘC phải khôi phục MST trước khi đăng ký tạm ngừng kinh doanh với CQĐKKD."
+      ]
+    },
+    "tt90_12": {
+      "tldr": "Quy định thời hạn 02 ngày làm việc CQT xử lý thông báo tạm ngừng/hoạt động trở lại (27/TB-ĐKT, 33/TB-ĐKT, 34/TB-ĐKT) và cập nhật đồng bộ từ CQĐKKD.",
+      "points": [
+        "Trong 02 ngày làm việc từ khi nhận đủ hồ sơ Mẫu 23/ĐKT, CQT ban hành Thông báo chấp thuận/không chấp thuận 27/TB-ĐKT (và 33/TB-ĐKT, 34/TB-ĐKT cho đơn vị phụ thuộc nếu có).",
+        "Với DN/HTX/ĐVPT đăng ký tạm ngừng qua CQĐKKD hoặc cơ quan có thẩm quyền, CQT tự động cập nhật trạng thái (trừ trường hợp đang ở trạng thái 06)."
+      ]
+    },
+    "tt90_13": {
+      "tldr": "Quy định đầy đủ các trường hợp, nguyên tắc và thành phần hồ sơ chấm dứt hiệu lực mã số thuế đối với tổ chức (giải thể, phá sản, thu hồi giấy phép, tổ chức lại, nhà thầu/dầu khí/sàn TMĐT/NCCNN, trạng thái 06).",
+      "points": [
+        "Nguyên tắc: MST chấm dứt không được dùng lại (trừ khôi phục); chấm dứt MST chính phải đồng thời chấm dứt MST nộp thay và toàn bộ đơn vị phụ thuộc.",
+        "Bổ sung trường hợp chấm dứt MST của chủ quản sàn TMĐT khi không còn chức năng đặt hàng/thanh toán và NCCNN chấm dứt kinh doanh tại Việt Nam.",
+        "ĐVPT của DN/HTX và NNT đang ở trạng thái 06 phải nộp Mẫu 24/ĐKT hoàn thành nghĩa vụ thuế tại CQT trước khi nộp hồ sơ giải thể/chấm dứt tại CQĐKKD; đơn vị chủ quản có thể cam kết điện tử kế thừa toàn bộ nghĩa vụ thuế của ĐVPT không đủ khả năng nộp."
+      ]
+    },
+    "tt90_14": {
+      "tldr": "Liệt kê 03 nghĩa vụ bắt buộc tổ chức phải hoàn thành trước khi chấm dứt hiệu lực mã số thuế: hóa đơn, khai/nộp/xử lý thuế nộp thừa và chấm dứt toàn bộ đơn vị phụ thuộc.",
+      "points": [
+        "Hoàn thành nghĩa vụ về hóa đơn theo pháp luật về hóa đơn.",
+        "Hoàn thành nghĩa vụ nộp hồ sơ khai thuế, nộp thuế, xử lý tiền thuế nộp thừa và thuế GTGT chưa khấu trừ hết theo NĐ 252/2026.",
+        "Đơn vị chủ quản chỉ được chấm dứt MST sau khi toàn bộ đơn vị phụ thuộc đã hoàn thành thủ tục chấm dứt hiệu lực MST."
+      ]
+    },
+    "tt90_15": {
+      "tldr": "Quy định chi tiết quy trình, mốc thời gian CQT xử lý hồ sơ chấm dứt hiệu lực MST (17/TB-ĐKT, 28/TB-ĐKT, 18/TB-ĐKT, 39/TB-ĐKT), xử lý thu hồi giấy phép, phá sản, sắp xếp bộ máy và cơ chế 180 ngày.",
+      "points": [
+        "Mốc xử lý: 02 ngày làm việc ra 17/TB-ĐKT (nêu rõ có kiểm tra trụ sở hay không) và 35/TB-ĐKT (nếu còn ĐVPT); 03 ngày làm việc đề nghị Hải quan xác nhận hoàn thành thuế XNK; 03 ngày làm việc sau khi hoàn thành nghĩa vụ ra 18/TB-ĐKT hoặc 28/TB-ĐKT.",
+        "Chuyển nghĩa vụ thuế (Mẫu 39/TB-ĐKT) từ ĐVPT sang đơn vị chủ quản hoặc từ tổ chức bị chia/sáp nhập/hợp nhất sang đơn vị mới nếu có văn bản cam kết/thỏa thuận kế thừa.",
+        "Cơ chế 180 ngày: quá 180 ngày từ khi nhận thông tin giải thể dù đã cấp 28/TB-ĐKT mà chưa có xác nhận của CQĐKKD, CQT đề nghị CQĐKKD cập nhật tình trạng 'đã giải thể' để chấm dứt MST.",
+        "Quy định rõ cập nhật trạng thái 03, 01, 06, 07 cho thu hồi giấy phép (cưỡng chế nợ/vi phạm PL), mở/tuyên bố phá sản và sắp xếp tổ chức bộ máy nhà nước."
+      ]
+    },
+    "tt90_16": {
+      "tldr": "Thiết lập quy trình chuẩn 2 bước xử lý NNT không hoạt động tại địa chỉ đăng ký: chuyển trạng thái 09 (chờ xác minh — 05 ngày làm việc giải trình) trước khi xác minh thực tế (15/BB-XMHĐ) và ban hành Thông báo 16/TB-ĐKT (trạng thái 06).",
+      "points": [
+        "07 trường hợp chuyển trạng thái 09 trong 01 ngày làm việc: không nộp HSKT sau 2 lần đôn đốc, thư bưu điện trả lại, tố giác có chứng cứ, văn bản cơ quan NN, hoặc phân loại rủi ro cao khi ĐK HĐĐT / ĐKKD / ĐKT; thông báo qua tài khoản thuế, email, ĐT, eTaxMobile, VNeID.",
+        "Nếu quá 05 ngày làm việc NNT không nộp HSKT/không giải trình hoặc không được chấp thuận: CQT xác minh thực tế với UBND cấp xã/Công an (15/BB-XMHĐ), ra 16/TB-ĐKT trong 03 ngày làm việc, chuyển trạng thái 06, truyền sang CQĐKKD và công khai; thông báo ĐVPT (26/TB-ĐKT trong 02 ngày từ trạng thái 09).",
+        "NNT ở trạng thái 06 muốn giải thể vẫn được nộp hồ sơ chấm dứt MST (chuyển trạng thái 06 lý do 03 trong 01 ngày làm việc) mà không bắt buộc xác minh địa chỉ lại; CQT cũng được chấm dứt MST khi NNT đã xóa nợ/không phát sinh nghĩa vụ."
+      ]
+    },
+    "tt90_17": {
+      "tldr": "Quy định các trường hợp, điều kiện và hồ sơ đề nghị khôi phục mã số thuế của tổ chức (Mẫu 25/ĐKT), bao gồm khôi phục tình trạng pháp lý từ CQĐKKD, sau trạng thái 06, hủy thu hồi giấy phép hoặc muốn hoạt động lại trước khi có 18/TB-ĐKT.",
+      "points": [
+        "Hồ sơ: Mẫu 25/ĐKT (kèm văn bản hủy thu hồi giấy phép trong 10 ngày làm việc, hoặc văn bản hủy quyết định chấm dứt ĐVPT, hoặc Mẫu 08-MST nếu đã đổi địa chỉ chưa đăng ký).",
+        "NNT thuộc diện trạng thái 06 hoặc xin hoạt động lại phải hoàn thành đầy đủ nghĩa vụ thuế, hóa đơn, xử phạt theo NĐ 252/2026 trước khi được khôi phục.",
+        "Nếu bị thu hồi GCNĐKKD theo đề nghị của CQT, CQT quản lý trực tiếp gửi văn bản đề nghị khôi phục tình trạng pháp lý sang CQĐKKD chậm nhất 03 ngày làm việc."
+      ]
+    },
+    "tt90_18": {
+      "tldr": "Quy định trình tự, thời hạn xử lý khôi phục MST (19.1/TB-ĐKT, xác minh thực tế 15/BB-XMHĐ trong 10 ngày làm việc, ra 19/TB-ĐKT trong 03 ngày làm việc) và các trường hợp từ chối khôi phục (38/TB-ĐKT).",
+      "points": [
+        "Trường hợp hủy thu hồi giấy phép: ra 19/TB-ĐKT (và 37/TB-ĐKT cho ĐVPT) trong 03 ngày làm việc; trường hợp đang ở trạng thái 06 phải xác minh thực tế trong 10 ngày làm việc và lập 19.1/TB-ĐKT liệt kê nghĩa vụ còn thiếu.",
+        "Sau khi NNT nộp đủ thuế, hồ sơ khai, chấp hành xử phạt (bao gồm cả nghĩa vụ ĐVPT), CQT ra 19/TB-ĐKT trong 03 ngày làm việc và công khai khôi phục.",
+        "Từ chối khôi phục (Mẫu 38/TB-ĐKT) nếu: hồ sơ không đủ/không đúng trường hợp; quá 30 ngày không hoàn thành nghĩa vụ thuế/hóa đơn mà không giải trình được; hoặc xác minh thực tế không hoạt động tại địa chỉ / rủi ro cao khi đổi địa chỉ chưa ĐKKD."
+      ]
+    },
+    "tt90_19": {
+      "tldr": "Quy định xử lý mã số thuế trong 05 trường hợp tổ chức lại tổ chức: chia, tách, sáp nhập, hợp nhất và chuyển đổi loại hình.",
+      "points": [
+        "Chia / Hợp nhất: tổ chức bị chia, bị hợp nhất phải chấm dứt hiệu lực MST; tổ chức mới thành lập đăng ký cấp MST mới.",
+        "Tách / Sáp nhập: tổ chức bị tách và tổ chức nhận sáp nhập được giữ nguyên MST (nộp 08-MST trong 10 ngày làm việc nếu đổi thông tin); tổ chức được tách cấp MST mới; tổ chức bị sáp nhập chấm dứt MST.",
+        "Chuyển đổi loại hình: giữ nguyên MST, thông báo thay đổi 08-MST trong 10 ngày làm việc (DN/HTX liên thông tự động qua CQĐKKD)."
+      ]
+    },
+    "tt90_20": {
+      "tldr": "Quy định thủ tục chấm dứt MST cũ và cấp MST mới khi chuyển đổi mô hình hoạt động giữa đơn vị độc lập và đơn vị phụ thuộc.",
+      "points": [
+        "Đơn vị phụ thuộc chuyển thành đơn vị độc lập (hoặc ngược lại): đơn vị cũ chấm dứt MST, đơn vị sau chuyển đổi đăng ký cấp MST mới (10 hoặc 13 chữ số).",
+        "Đơn vị độc lập chuyển thành ĐVPT của đơn vị chủ quản khác, hoặc ĐVPT chuyển từ chủ quản này sang chủ quản khác: chấm dứt MST cũ, đăng ký MST 13 chữ số mới và chủ quản mới khai bổ sung Mẫu BK02-ĐKT."
+      ]
+    },
+    "tt90_21": {
+      "tldr": "Quy định địa điểm nộp và hồ sơ đăng ký thuế lần đầu đối với hộ kinh doanh, hộ gia đình, cá nhân kinh doanh, cá nhân làm công ăn lương, người phụ thuộc và cá nhân không cư trú KD TMĐT — phân tách rõ nhóm có Số định danh cá nhân và nhóm CQT cấp MST.",
+      "points": [
+        "HKD liên thông theo NĐ 168/2025; HKD/CNKD không phải ĐKKD nộp Mẫu 03-ĐKT (hoặc tờ khai thuế tích hợp ĐKT) tại Thuế cơ sở nơi đặt trụ sở/cư trú/có BĐS cho thuê; lập thêm địa điểm KD thực hiện theo NĐ 68/2026 & TT 18/2026.",
+        "Cá nhân ủy quyền cơ quan chi trả thu nhập (chỉ ủy quyền tại 01 nơi): nộp 41/UQ-ĐKT (+ 07/XN-NPT-TNCN nếu trực tiếp nuôi dưỡng theo Điều 47 NĐ 253/2026); cơ quan chi trả tổng hợp Mẫu 05-ĐKT-TH và 20-ĐKT-TH.",
+        "Cá nhân không ủy quyền: nộp 05-ĐKT (cá nhân) hoặc 20-ĐKT (người phụ thuộc) tại Thuế tỉnh/TP (nếu nhận lương từ nước ngoài/tổ chức quốc tế/ĐSQ) hoặc Thuế cơ sở nơi cư trú.",
+        "Cá nhân có quốc tịch nước ngoài hoặc người VN ở nước ngoài không có số định danh cá nhân nộp kèm bản sao hộ chiếu/giấy tờ hợp pháp (+ văn bản bổ nhiệm nếu không cư trú nhận lương từ nước ngoài); cá nhân nộp thay dùng 04.1-ĐKT; cá nhân không cư trú KD TMĐT thực hiện theo Điều 42 NĐ 252/2026."
+      ]
+    },
+    "tt90_22": {
+      "tldr": "Quy định xử lý hồ sơ đăng ký thuế lần đầu cho hộ kinh doanh, hộ gia đình, cá nhân: đối chiếu CSDL quốc gia về dân cư, cấp 10-MST / 14-MST / 11-MST điện tử trong 03 ngày làm việc và xử lý khi gián đoạn kết nối.",
+      "points": [
+        "Nhóm dùng Số định danh cá nhân: khớp đúng CSDLQGDC → cập nhật và thông báo trong 03 ngày làm việc (cấp 10-MST cho HKD/CNKD); không khớp → gửi 01/TB-TĐT (01 ngày), 01/TB-BSTT-NNT hoặc 40/TB-ĐKT cho cơ quan chi trả (02 ngày).",
+        "Nếu gián đoạn kết nối CSDLQGDC: cá nhân nộp kèm bản sao Căn cước/CCCD; sau khi kết nối lại nếu không khớp quá 10 ngày làm việc không điều chỉnh sẽ chuyển trạng thái 'MST chờ cập nhật thông tin số định danh cá nhân'.",
+        "Nhóm CQT cấp MST: cấp bản điện tử 10-MST (CNKD), 14-MST (cá nhân/NPT), 11-MST (nộp thay) trong 03 ngày làm việc."
+      ]
+    },
+    "tt90_23": {
+      "tldr": "Quy định địa điểm nộp và hồ sơ thay đổi thông tin đăng ký thuế đối với HKD, hộ gia đình, cá nhân (kể cả đăng ký tăng/giảm người phụ thuộc và chuyển địa điểm kinh doanh).",
+      "points": [
+        "HKD liên thông đổi thông tin qua CQĐKKD; đổi địa điểm kinh doanh theo NĐ 68/2026 & TT 18/2026; đổi trụ sở khác CQT phải nộp 08-MST tại nơi đi để lấy 09-MST trước (CNKD không ĐKKD nộp 30/ĐKT tại Thuế cơ sở nơi đến trong 10 ngày làm việc).",
+        "Cá nhân & người phụ thuộc: ủy quyền qua cơ quan chi trả (41/UQ-ĐKT → 05-ĐKT-TH, 20-ĐKT-TH) hoặc tự nộp 08-MST / 20-ĐKT.",
+        "Chứng minh người phụ thuộc chỉ phải nộp 01 lần trong suốt thời gian giảm trừ gia cảnh; khi đổi nơi làm việc thì cung cấp lại hồ sơ xác định NPT cho cơ quan chi trả mới."
+      ]
+    },
+    "tt90_24": {
+      "tldr": "Quy định thời hạn xử lý thay đổi thông tin của HKD/cá nhân (2–3 ngày làm việc), kiểm tra trụ sở trước chuyển địa điểm đối với rủi ro cao và cơ chế tự động cập nhật khi thay đổi chủ hộ kinh doanh.",
+      "points": [
+        "Thay đổi không đổi CQT: 02–03 ngày làm việc; chuyển địa điểm: rủi ro cao thông báo kiểm tra 42/TB-ĐKT (02 ngày) và ra 09-MST sau 05 ngày kể từ kết luận; không kiểm tra ra 09-MST trong 07 ngày làm việc; nơi đến xử lý trong 03 ngày làm việc.",
+        "Đột phá khi thay đổi chủ hộ kinh doanh: Hệ thống tự động cập nhật MST HKD theo số định danh chủ hộ mới và chấm dứt MST theo chủ hộ cũ mà KHÔNG làm chấm dứt hoạt động của HKD.",
+        "Chủ hộ mới kế thừa toàn bộ nghĩa vụ thuế chưa hoàn thành của chủ hộ cũ và được bù trừ/hoàn trả khoản nộp thừa chuyển từ chủ hộ cũ."
+      ]
+    },
+    "tt90_25": {
+      "tldr": "Quy định thủ tục thông báo tạm ngừng/tiếp tục kinh doanh trở lại của HKD, hộ gia đình, cá nhân kinh doanh và yêu cầu khôi phục MST nếu đang ở trạng thái 06.",
+      "points": [
+        "Hộ gia đình, CNKD không thuộc diện ĐKKD nộp Mẫu 23/ĐKT cho CQT quản lý trực tiếp; tạm ngừng địa điểm kinh doanh thực hiện theo NĐ 68/2026 và TT 18/2026.",
+        "HKD đang bị thông báo không hoạt động tại địa chỉ đăng ký (trạng thái 06) phải khôi phục MST trước khi đăng ký tạm ngừng với CQĐKKD."
+      ]
+    },
+    "tt90_26": {
+      "tldr": "Quy định CQT xử lý thông báo tạm ngừng/tiếp tục kinh doanh của hộ gia đình, CNKD trong 02 ngày làm việc (27/TB-ĐKT) và tự động cập nhật giao dịch từ CQĐKKD.",
+      "points": [
+        "Ban hành Thông báo 27/TB-ĐKT trong 02 ngày làm việc kể từ ngày nhận đủ hồ sơ Mẫu 23/ĐKT.",
+        "Với HKD đăng ký qua CQĐKKD, CQT tự động cập nhật khi nhận giao dịch liên thông (trừ trường hợp đang ở trạng thái 06)."
+      ]
+    },
+    "tt90_27": {
+      "tldr": "Quy định các trường hợp và hồ sơ chấm dứt hiệu lực MST đối với HKD, hộ gia đình, cá nhân kinh doanh (kể cả chuyển đổi lên doanh nghiệp) và cá nhân (chết/mất tích, hủy số định danh, MST cũ không khớp CSDLQGDC).",
+      "points": [
+        "HKD/CNKD chấm dứt MST kinh doanh khi: chấm dứt hoạt động, bị thu hồi GCNĐKHKD, chuyển đổi lên doanh nghiệp, hoặc bị thông báo không hoạt động tại địa chỉ (Mẫu 24/ĐKT).",
+        "Cá nhân chấm dứt MST khi: chết/mất tích/mất NLHVDS; số định danh cá nhân bị hủy (xác lập lại số mới); hoặc MST cũ mang quốc tịch VN nhưng thông tin không khớp CSDLQGDC và không còn nợ thuế.",
+        "Khi chấm dứt hoạt động kinh doanh phải chấm dứt trụ sở và mọi địa điểm KD; nếu chỉ đóng trụ sở nhưng còn địa điểm KD khác thì làm thủ tục đổi địa chỉ trụ sở."
+      ]
+    },
+    "tt90_28": {
+      "tldr": "Quy định các nghĩa vụ thuế, hóa đơn phải hoàn thành trước khi chấm dứt MST của HKD/cá nhân; cơ chế cam kết kế thừa khi HKD chuyển lên DNNVV; và nguyên tắc giữ nguyên MST cá nhân của chủ hộ.",
+      "points": [
+        "Hoàn thành nghĩa vụ về hóa đơn, hồ sơ khai thuế, nộp thuế, xử lý nộp thừa và toàn bộ nghĩa vụ tại các địa điểm kinh doanh.",
+        "HKD chuyển lên DNNVV: hoàn thành nghĩa vụ thuế hoặc gửi văn bản cam kết DNNVV chuyển đổi kế thừa toàn bộ nghĩa vụ thuế của HKD.",
+        "Chấm dứt MST hoạt động kinh doanh của HKD/CNKD KHÔNG làm chấm dứt hiệu lực MST cá nhân của chủ hộ — chủ hộ tiếp tục dùng số định danh/MST cho các nghĩa vụ thuế cá nhân khác."
+      ]
+    },
+    "tt90_29": {
+      "tldr": "Quy định trình tự, thời hạn xử lý chấm dứt MST cho HKD/CNKD (17/TB-ĐKT, 28/TB-ĐKT, 18/TB-ĐKT, quy tắc 180 ngày), HKD chuyển đổi lên doanh nghiệp, cá nhân chết/mất tích và cá nhân đổi số định danh cá nhân (39/TB-ĐKT).",
+      "points": [
+        "Mốc xử lý HKD/CNKD: 02 ngày ra 17/TB-ĐKT; 03 ngày đề nghị Hải quan xác nhận; 03 ngày sau hoàn thành nghĩa vụ ra 18/TB-ĐKT (hoặc 28/TB-ĐKT cho HKD chờ CQĐKKD, áp dụng cơ chế 180 ngày).",
+        "HKD chuyển đổi lên doanh nghiệp: Hệ thống tự động cập nhật trạng thái chờ chấm dứt khi CQĐKKD cấp GCNĐKDN và tự động chấm dứt MST HKD sau khi hoàn thành nghĩa vụ/kế thừa.",
+        "Cá nhân được xác lập lại số định danh cá nhân mới: CQT cập nhật số mới, chấm dứt số cũ và chuyển nghĩa vụ thuế chưa hoàn thành sang số mới theo Mẫu 39/TB-ĐKT."
+      ]
+    },
+    "tt90_30": {
+      "tldr": "Quy định chấm dứt hiệu lực MST đối với HKD, cá nhân kinh doanh bị cơ quan thuế thông báo không hoạt động tại địa chỉ đã đăng ký (áp dụng quy trình trạng thái 09 → 06 tương tự Điều 16).",
+      "points": [
+        "Áp dụng cùng trình tự cảnh báo trạng thái 09 và xác minh thực tế như Điều 16; truyền thông tin trạng thái 06 ngay trong ngày cho hệ thống ĐKKD và phối hợp thu hồi GCNĐKHKD (trạng thái 06 lý do 13).",
+        "Trước khi chấm dứt hoạt động, HKD/CNKD phải nộp 24/ĐKT (chuyển trạng thái 06 lý do 03 trong 01 ngày làm việc), hoàn thành nghĩa vụ thuế và không bắt buộc xác minh địa chỉ lại."
+      ]
+    },
+    "tt90_31": {
+      "tldr": "Quy định 03 trường hợp và hồ sơ khôi phục MST của HKD, cá nhân: khôi phục tình trạng pháp lý HKD, xin hoạt động lại sau trạng thái 06 (Mẫu 25/ĐKT), hoặc Tòa án hủy quyết định tuyên bố chết/mất tích/mất NLHVDS.",
+      "points": [
+        "HKD được khôi phục tình trạng pháp lý tại CQĐKKD thì đồng thời được khôi phục MST (nếu đang trạng thái 06 vẫn phải nộp Mẫu 25/ĐKT tại CQT).",
+        "Nếu bị thu hồi GCNĐKHKD theo đề nghị của CQT, CQT gửi văn bản đề nghị khôi phục tình trạng pháp lý sang CQĐKKD chậm nhất 03 ngày làm việc.",
+        "Cá nhân bị chấm dứt do chết/mất tích được khôi phục theo quyết định hủy bỏ của Tòa án."
+      ]
+    },
+    "tt90_32": {
+      "tldr": "Quy định thời hạn CQT xử lý khôi phục MST cho HKD, cá nhân: ngay trong ngày với giao dịch liên thông, theo Điều 18 đối với trạng thái 06 và trong 03 ngày làm việc đối với quyết định của Tòa án.",
+      "points": [
+        "Khôi phục từ CQĐKKD: xử lý ngay trong ngày nhận thông tin trên Hệ thống ứng dụng ĐKT.",
+        "Khôi phục từ trạng thái 06 (Mẫu 25/ĐKT): thực hiện xác minh, rà soát nghĩa vụ thuế và từ chối (nếu quá 30 ngày không hoàn thành) tương tự điểm b, d khoản 1 Điều 18.",
+        "Khôi phục theo quyết định của Tòa án: hoàn thành trong 03 ngày làm việc."
+      ]
+    },
+    "tt90_33": {
+      "tldr": "Quy định quyền tra cứu thông tin MST công khai và 03 nhóm trạng thái MST (03, 05, 06) cơ quan thuế công khai trên Hệ thống thông tin quản lý thuế.",
+      "points": [
+        "Mọi tổ chức, cá nhân được tra cứu công khai: MST, tên NNT, địa chỉ trụ sở, trạng thái MST và CQT quản lý trực tiếp.",
+        "CQT công khai NNT thuộc trạng thái 03 (ngừng hoạt động chưa chấm dứt MST), trạng thái 06 (không hoạt động tại địa chỉ đăng ký) và trạng thái 05 (tạm ngừng kinh doanh).",
+        "Hệ thống tự động cập nhật tình trạng 'Đã chấm dứt hiệu lực MST' hoặc 'Đã khôi phục MST về trạng thái hoạt động' ngay khi hoàn tất thủ tục."
+      ]
+    },
+    "tt90_34": {
+      "tldr": "Quy định khai thác CSDL quốc gia về dân cư, tài khoản định danh điện tử VNeID mức 2 và CSDL chuyên ngành nhằm cắt giảm hồ sơ giấy và tự động hóa đăng ký thuế cá nhân.",
+      "points": [
+        "Không yêu cầu NNT khai báo lại hoặc nộp lại giấy tờ đối với thông tin đã có và đã kết nối chia sẻ từ CSDLQGDC, CSDL chuyên ngành.",
+        "Cá nhân có tài khoản định danh điện tử mức độ 2 (NĐ 69/2024) được miễn nộp bản sao hộ chiếu nếu hộ chiếu đã tích hợp vào tài khoản định danh.",
+        "Khi CSDLQGDC kết nối và tự động đồng bộ cấp mới/thay đổi số định danh cá nhân với CSDL thuế thì cá nhân không phải thực hiện thủ tục đăng ký thuế."
+      ]
+    },
+    "tt90_35": {
+      "tldr": "Quy định quy trình dự phòng xử lý hồ sơ đăng ký thuế bằng bản giấy khi hệ thống công nghệ thông tin gặp sự cố kỹ thuật hoặc trường hợp bất khả kháng.",
+      "points": [
+        "Áp dụng khi Hệ thống ứng dụng ĐKT, Hệ thống ĐKKD hoặc CSDLQGDC gặp sự cố kỹ thuật hoặc bất khả kháng (Cục Thuế thông báo thời gian dự kiến khắc phục).",
+        "CQT xử lý bằng bản giấy và trả kết quả qua bưu chính đúng hạn, đồng thời gửi bản điện tử sau khi khắc phục.",
+        "Trong 30 ngày từ khi Cục Thuế thông báo khắc phục xong sự cố, CQT phải cập nhật toàn bộ dữ liệu dự phòng lên Hệ thống."
+      ]
+    },
+    "tt90_36": {
+      "tldr": "Thông tư có hiệu lực từ ngày 01/07/2026, thay thế toàn bộ Thông tư 86/2024/TT-BTC và bãi bỏ Điều 10 Thông tư 40/2025/TT-BTC (về mô hình chính quyền địa phương 02 cấp).",
+      "points": [
+        "Hiệu lực thi hành: 01/07/2026 (đồng bộ với Luật Quản lý thuế 108/2025/QH15 và Nghị định 252/2026/NĐ-CP).",
+        "Thay thế hoàn toàn TT 86/2024/TT-BTC ngày 23/12/2024; bãi bỏ Điều 10 TT 40/2025/TT-BTC.",
+        "Lộ trình áp dụng toàn bộ giao dịch điện tử thực hiện theo khoản 4 Điều 52 Luật 108/2025."
+      ]
+    },
+    "tt90_37": {
+      "tldr": "Quy định 06 nội dung chuyển tiếp quan trọng về sử dụng số định danh cá nhân thay MST, xử lý trạng thái 10, hợp nhất nhiều MST cũ mà không cần sửa hóa đơn/chứng từ đã lập và xử lý DN/HKD có ĐKKD nhưng chưa có MST.",
+      "points": [
+        "Hồ sơ nộp trước 01/07/2026 tiếp tục giải quyết theo quy định tại thời điểm nộp; tổ chức tiếp tục dùng MST cũ; cá nhân/HKD/CNKD sử dụng số định danh cá nhân làm MST.",
+        "MST cấp trước 01/07/2025 chưa khớp CSDLQGDC (trạng thái 10) phải làm thủ tục thay đổi thông tin để khớp trước khi dùng số định danh thay MST.",
+        "Cá nhân có nhiều MST phải cập nhật số định danh để tích hợp dữ liệu; hóa đơn, chứng từ, hồ sơ thuế đã lập bằng MST cũ vẫn có giá trị pháp lý và KHÔNG phải điều chỉnh sang số định danh.",
+        "DN/HTX/HKD đã có GCNĐKKD nhưng chưa có MST phải nộp hồ sơ ĐKT và bị xử phạt VPHC theo NĐ 125/2020 (sửa bởi NĐ 310/2025) hoặc đề nghị thu hồi GCNĐKKD."
+      ]
+    },
+    "tt90_38": {
+      "tldr": "Phân công trách nhiệm tổ chức thực hiện cho Cục Thuế, cơ quan thuế các cấp (bao gồm khôi phục MST để khắc phục sai sót của CQT) và người nộp thuế.",
+      "points": [
+        "Cục Thuế tổ chức hướng dẫn, xây dựng cơ sở dữ liệu HKD/CNKD và ban hành quy định phân công CQT quản lý.",
+        "CQT có trách nhiệm tự khôi phục MST khi đã chấm dứt sai quy định/thiếu trình tự hoặc khi phát sinh nghĩa vụ NSNN mới sau khi đã chấm dứt MST.",
+        "Công dân Việt Nam chưa có số định danh cá nhân phải liên hệ Công an cấp xã để thu thập thông tin vào CSDLQGDC và cấp số định danh trước khi đăng ký thuế."
+      ]
+    },
+    "tt90_pl1": {
+      "tldr": "Danh mục chính thức 10 mã trạng thái mã số thuế (00, 01, 02, 03, 04 [hết hiệu lực], 05, 06, 07, 09, 10) kèm đầy đủ mã lý do và diễn giải chi tiết áp dụng trên Hệ thống ứng dụng đăng ký thuế.",
+      "points": [
+        "00 (Đã cấp MST: 01 chưa hoạt động, 02 đang hoạt động, 03 cá nhân chưa phát sinh nghĩa vụ); 01 (Đã chấm dứt MST); 02 (Đã chuyển CQT quản lý); 03 (Ngừng hoạt động chưa chấm dứt MST); 04 (Hết hiệu lực); 05 (Tạm ngừng KD).",
+        "06 (Không hoạt động tại địa chỉ đăng ký — gồm 6 mã lý do: 03, 07, 09, 12, 13, 17); 07 (Chờ làm thủ tục phá sản).",
+        "09 (MỚI — Chờ xác minh tình trạng hoạt động tại địa chỉ đăng ký — 7 mã lý do từ 01 đến 07); 10 (MST chờ cập nhật thông tin số định danh cá nhân)."
+      ]
+    }
   }
 }

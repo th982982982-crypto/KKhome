@@ -2977,5 +2977,189 @@
         ]
       }
     ]
+  },
+  "tt90": {
+    "tt90_4": [
+      {
+        "match": "không phải thực hiện thủ tục đăng ký thuế trong trường hợp toàn bộ doanh thu phát sinh tại Việt Nam đã được khấu trừ, nộp thay thuế",
+        "title": "Miễn đăng ký thuế cho Nhà cung cấp nước ngoài (NCCNN)",
+        "summary": "Nhà cung cấp nước ngoài kinh doanh TMĐT/dịch vụ số có doanh thu tại Việt Nam được <b>miễn thủ tục đăng ký thuế</b> nếu toàn bộ doanh thu phát sinh tại Việt Nam đã được tổ chức khấu trừ VAT tại VN hoặc chủ quản nền tảng TMĐT khấu trừ, nộp thay đầy đủ theo Điều 43 NĐ 252/2026.",
+        "links": [
+          {
+            "targetSlug": "nd252",
+            "targetAnchor": "nd252_40",
+            "label": "Xem Điều 40 NĐ 252/2026 — NCCNN trực tiếp khai nộp thuế"
+          },
+          {
+            "targetSlug": "nd252",
+            "targetAnchor": "nd252_43",
+            "label": "Xem Điều 43 NĐ 252/2026 — Khấu trừ, nộp thay qua sàn TMĐT"
+          }
+        ]
+      },
+      {
+        "match": "Chủ quản nền tảng thương mại điện tử, nền tảng số khác ở trong nước có chức năng đặt hàng trực tuyến và chức năng thanh toán",
+        "title": "Sàn TMĐT trong nước phải đăng ký MST nộp thay riêng",
+        "summary": "Chủ quản nền tảng TMĐT/nền tảng số trong nước có chức năng <b>đặt hàng trực tuyến và thanh toán</b> phải nộp Mẫu <b>04.1-ĐKT</b> để được cấp <b>MST nộp thay 10 chữ số riêng</b> (Thông báo 11-MST) phục vụ khấu trừ, nộp thay cho NCCNN, HKD và cá nhân kinh doanh.",
+        "links": [
+          {
+            "targetSlug": "nd252",
+            "targetAnchor": "nd252_45",
+            "label": "Xem Điều 45 NĐ 252/2026 — ĐKT & nộp thay của chủ quản sàn TMĐT"
+          }
+        ]
+      }
+    ],
+    "tt90_5": [
+      {
+        "match": "mã số thuế nộp thay và các mã số thuế 13 chữ số theo mã số thuế nộp thay được cơ quan thuế cập nhật tương ứng",
+        "title": "Tự động đồng bộ MST nộp thay theo MST chính",
+        "summary": "Khi tổ chức thay đổi thông tin ĐKT, tạm ngừng, chấm dứt hay khôi phục đối với <b>MST chính</b>, cơ quan thuế <b>tự động cập nhật tương ứng</b> cho MST nộp thay (10 chữ số) và các MST 13 chữ số kèm theo — NNT <b>không phải nộp hồ sơ riêng</b> cho MST nộp thay.",
+        "links": []
+      },
+      {
+        "match": "thuế thu nhập doanh nghiệp bổ sung theo quy định về thuế tối thiểu toàn cầu",
+        "title": "Mã số thuế riêng cho Thuế tối thiểu toàn cầu (GMT)",
+        "summary": "Tổ chức kê khai và nộp thuế TNDN bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu (Nghị quyết 107/2023/QH15, NĐ 236/2025/NĐ-CP) được cấp <b>MST 10 chữ số riêng</b> để trực tiếp kê khai, nộp thuế bổ sung.",
+        "links": []
+      }
+    ],
+    "tt90_6": [
+      {
+        "match": "bao gồm thông tin sinh trắc học theo quy định về định danh và xác thực điện tử của Chính phủ và lộ trình của cơ quan thuế",
+        "title": "Xác thực điện tử kèm sinh trắc học khi đăng ký thuế",
+        "summary": "Hồ sơ đăng ký thuế trực tiếp với cơ quan thuế nộp qua Cổng DVCQG, VNeID hoặc Hệ thống TTQLT phải thực hiện <b>xác thực điện tử</b> của cá nhân / người đại diện theo pháp luật của tổ chức, <b>bao gồm xác thực sinh trắc học</b> theo quy định về định danh điện tử và lộ trình của ngành thuế.",
+        "links": [
+          {
+            "targetSlug": "nd252",
+            "targetAnchor": "nd252_50",
+            "label": "Xem Điều 50 NĐ 252/2026 — Giao dịch điện tử trong quản lý thuế"
+          }
+        ]
+      }
+    ],
+    "tt90_7": [
+      {
+        "match": "Bảng kê chủ sở hữu pháp lý, chủ sở hữu hưởng lợi của công ty nước ngoài có chi nhánh, văn phòng đại diện tại Việt Nam mẫu số BK07-ĐKT",
+        "title": "Kê khai Chủ sở hữu hưởng lợi (Beneficial Owner — BK07-ĐKT)",
+        "summary": "Tổ chức kinh tế nước ngoài có chi nhánh, văn phòng đại diện tại Việt Nam khi đăng ký thuế lần đầu phải lập thêm <b>Bảng kê BK07-ĐKT</b> khai báo thông tin chủ sở hữu pháp lý và chủ sở hữu hưởng lợi, đáp ứng chuẩn minh bạch thông tin doanh nghiệp và chống rửa tiền.",
+        "links": []
+      }
+    ],
+    "tt90_8": [
+      {
+        "match": "Giấy chứng nhận đăng ký thuế, Thông báo mã số thuế bản điện tử được ký số bởi người có thẩm quyền hoặc ký số của cơ quan thuế theo quy định của pháp luật có giá trị pháp lý như văn bản giấy",
+        "title": "Trả kết quả bản điện tử ký số trong 03 ngày làm việc",
+        "summary": "Cơ quan thuế cấp <b>10-MST / 11-MST bản điện tử ký số</b> trong <b>03 ngày làm việc</b> qua Cổng DVCQG, VNeID, Hệ thống TTQLT và email người đại diện pháp luật — có <b>giá trị pháp lý ngang văn bản giấy</b>.",
+        "links": []
+      }
+    ],
+    "tt90_10": [
+      {
+        "match": "hồ sơ thuộc diện phải kiểm tra tại trụ sở của người nộp thuế theo mẫu số 42/TB-ĐKT",
+        "title": "Kiểm tra trụ sở trước khi chuyển địa điểm (NNT rủi ro cao)",
+        "summary": "Nếu NNT chuyển trụ sở khác CQT bị phân loại <b>rủi ro cao</b> (theo Điều 22.3.a Luật 108 & TT 94/2026): trong <b>02 ngày làm việc</b> CQT ra <b>Mẫu 42/TB-ĐKT</b> hẹn kiểm tra trụ sở, và chỉ ban hành <b>09-MST</b> trong <b>05 ngày làm việc</b> sau khi ký kết luận kiểm tra/QĐ xử phạt. Nếu không thuộc diện kiểm tra thì ra 09-MST trong <b>07 ngày làm việc</b>.",
+        "links": [
+          {
+            "targetSlug": "luat-108",
+            "targetAnchor": "luat-108_22",
+            "label": "Xem Điều 22 Luật QLT 108/2025 — Kiểm tra thuế tại trụ sở"
+          },
+          {
+            "targetSlug": "tt94",
+            "targetAnchor": "tt94_1",
+            "label": "Xem TT 94/2026 — Quản lý tuân thủ & rủi ro thuế"
+          }
+        ]
+      },
+      {
+        "match": "văn bản đăng ký hủy chuyển địa điểm mẫu số 31/ĐKT",
+        "title": "Cảnh báo: quá 10 ngày không hoàn tất chuyển địa điểm có thể bị đóng trạng thái 06",
+        "summary": "Trong <b>10 ngày làm việc</b> từ ngày có 09-MST, nếu không chuyển nữa phải nộp <b>31/ĐKT</b> (CQT xác nhận <b>36/TB-ĐKT</b> trong 03 ngày). Nếu bỏ mặc không nộp hồ sơ nơi đến và không hủy, CQT nơi đến đôn đốc <b>01/TB-BSTT-NNT</b>, quá 10 ngày tiếp sẽ xác minh thực tế (<b>15/BB-XMHĐ</b>) và CQT nơi đi có thể ra <b>16/TB-ĐKT (trạng thái 06)</b>!",
+        "links": []
+      }
+    ],
+    "tt90_11": [
+      {
+        "match": "phải thực hiện thủ tục khôi phục mã số thuế",
+        "title": "Đang trạng thái 06 phải khôi phục MST trước khi tạm ngừng",
+        "summary": "Doanh nghiệp, HTX, tổ hợp tác (và hộ kinh doanh tại Điều 25.2) đã bị thông báo <b>không hoạt động tại địa chỉ đã đăng ký (trạng thái 06)</b> không được đăng ký tạm ngừng kinh doanh ngay — bắt buộc phải hoàn tất thủ tục <b>khôi phục MST</b> với cơ quan thuế trước.",
+        "links": []
+      }
+    ],
+    "tt90_15": [
+      {
+        "match": "quá 180 ngày kể từ ngày cơ quan thuế nhận được giao dịch trao đổi thông tin về quyết định giải thể",
+        "title": "Cơ chế 180 ngày xử lý doanh nghiệp 'treo' hồ sơ giải thể",
+        "summary": "Nếu DN/HTX (hoặc HKD tại Điều 29.1.a.6) đã được CQT cấp Thông báo hoàn thành nghĩa vụ thuế <b>28/TB-ĐKT</b> nhưng <b>quá 180 ngày</b> không nộp bước cuối cho CQĐKKD, CQT gửi văn bản đề nghị CQĐKKD cập nhật tình trạng pháp lý <b>'đã giải thể'</b> để chấm dứt hiệu lực MST trên hệ thống.",
+        "links": []
+      }
+    ],
+    "tt90_16": [
+      {
+        "match": "trạng thái 09 “Người nộp thuế chờ xác minh tình trạng hoạt động tại địa chỉ đã đăng ký”",
+        "title": "Trạng thái 09 MỚI — Cảnh báo 05 ngày làm việc trước khi đóng MST (trạng thái 06)",
+        "summary": "Điểm mới quan trọng của TT 90/2026: khi phát sinh <b>01 trong 07 dấu hiệu</b> (nợ HSKT sau 2 lần đôn đốc, bưu điện trả thư, tố giác có chứng cứ, rủi ro cao khi ĐK HĐĐT/ĐKKD/ĐKT...), CQT chuyển MST sang <b>trạng thái 09</b> trong 01 ngày làm việc và báo qua tài khoản thuế/email/ĐT/eTaxMobile/VNeID. NNT có <b>05 ngày làm việc</b> để nộp HSKT hoặc giải trình trước khi CQT xuống xác minh thực tế lập <b>15/BB-XMHĐ</b> và khóa sang <b>trạng thái 06 (16/TB-ĐKT)</b>.",
+        "links": [
+          {
+            "targetSlug": "tt90",
+            "targetAnchor": "tt90_pl1",
+            "label": "Xem Phụ lục I — Bảng chi tiết 7 mã lý do của Trạng thái 09"
+          }
+        ]
+      }
+    ],
+    "tt90_18": [
+      {
+        "match": "trong thời hạn 30 ngày kể từ ngày cơ quan thuế thông báo cho người nộp thuế danh sách các hồ sơ khai thuế còn thiếu",
+        "title": "Hạn chót 30 ngày hoàn thành nghĩa vụ khi khôi phục MST",
+        "summary": "Sau khi CQT gửi Thông báo <b>19.1/TB-ĐKT</b> liệt kê hồ sơ khai còn thiếu, tiền thuế nợ và xử phạt hành chính, NNT có tối đa <b>30 ngày</b> để hoàn thành. Nếu quá 30 ngày không hoàn thành mà không giải trình được lý do, CQT ban hành <b>Mẫu 38/TB-ĐKT từ chối khôi phục MST</b>.",
+        "links": []
+      }
+    ],
+    "tt90_24": [
+      {
+        "match": "Việc cập nhật trạng thái này không làm chấm dứt hoạt động của hộ kinh doanh",
+        "title": "Thay đổi chủ hộ kinh doanh: tự động đổi MST & kế thừa nghĩa vụ thuế",
+        "summary": "Khi thay đổi chủ hộ kinh doanh qua CQĐKKD, hệ thống thuế tự động cập nhật MST HKD theo <b>số định danh chủ hộ mới</b> và chấm dứt MST theo chủ hộ cũ <b>mà không làm gián đoạn hoạt động HKD</b>. Chủ hộ mới kế thừa toàn bộ nghĩa vụ thuế của chủ hộ cũ và được <b>bù trừ hoặc hoàn trả</b> khoản thuế nộp thừa chuyển sang.",
+        "links": []
+      }
+    ],
+    "tt90_28": [
+      {
+        "match": "cam kết doanh nghiệp nhỏ và vừa chuyển đổi từ hộ kinh doanh kế thừa toàn bộ nghĩa vụ thuế của hộ kinh doanh",
+        "title": "HKD chuyển lên DNNVV: được cam kết kế thừa nghĩa vụ thuế để chuyển đổi nhanh",
+        "summary": "Khi HKD chuyển đổi lên DNNVV, không nhất thiết phải thanh toán xong ngay mọi nghĩa vụ trước lúc đóng MST hộ — có thể nộp <b>văn bản cam kết DNNVV mới kế thừa toàn bộ nghĩa vụ thuế</b> của hộ kinh doanh. Đồng thời theo khoản 4 Điều 28, <b>MST cá nhân (số định danh) của chủ hộ KHÔNG bị chấm dứt</b>.",
+        "links": [
+          {
+            "targetSlug": "luat-28",
+            "targetAnchor": "luat-28_20",
+            "label": "Xem Điều 20 Luật 28/2026 — Gói hỗ trợ 36 tháng cho HKD lên DN"
+          }
+        ]
+      }
+    ],
+    "tt90_34": [
+      {
+        "match": "không phải nộp bản sao hộ chiếu trong hồ sơ đăng ký thuế",
+        "title": "VNeID mức độ 2: miễn nộp bản sao hộ chiếu & tiến tới tự động ĐKT",
+        "summary": "Cá nhân kích hoạt <b>tài khoản định danh điện tử mức độ 2</b> (theo NĐ 69/2024) được miễn nộp bản sao hộ chiếu nếu đã tích hợp vào VNeID. Khi CSDLQGDC tự động đồng bộ cấp mới/thay đổi số định danh với CSDL thuế (khoản 3), cá nhân <b>không cần làm thủ tục đăng ký thuế</b>.",
+        "links": []
+      }
+    ],
+    "tt90_37": [
+      {
+        "match": "không phải điều chỉnh thông tin mã số thuế trên hóa đơn, chứng từ, hồ sơ thuế sang số định danh cá nhân",
+        "title": "Hợp nhất nhiều MST vào Số định danh cá nhân: KHÔNG phải sửa hóa đơn cũ",
+        "summary": "Khi cá nhân có nhiều hơn 01 MST cũ và đã tích hợp vào <b>Số định danh cá nhân</b>, toàn bộ hóa đơn, chứng từ, hồ sơ thuế, giấy tờ pháp lý đã lập bằng MST cũ <b>tiếp tục có giá trị pháp lý</b> để làm thủ tục thuế và chứng minh nghĩa vụ thuế — <b>không phải lập điều chỉnh hay thay thế hóa đơn</b>.",
+        "links": [
+          {
+            "targetSlug": "luat-108",
+            "targetAnchor": "luat-108_11",
+            "label": "Xem Điều 11 Luật QLT 108/2025 — Số định danh cá nhân thay MST"
+          }
+        ]
+      }
+    ]
   }
 }
